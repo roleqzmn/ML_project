@@ -11,7 +11,7 @@ import itertools
 import json
 import math
 import random
-import wave
+import soundfile as sf
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -23,8 +23,8 @@ SPLITS = ("train", "val", "test")
 
 
 def audio_info(path):
-    with wave.open(str(path), "rb") as audio:
-        return audio.getframerate(), audio.getnframes()
+    info = sf.info(str(path))
+    return info.samplerate, info.frames
 
 
 def write_csv(path, rows, fields):

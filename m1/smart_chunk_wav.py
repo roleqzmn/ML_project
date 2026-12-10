@@ -112,7 +112,7 @@ def speech_measure(speech):
 
 
 def parse_args(argv=None):
-    parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0],
+    parser = argparse.ArgumentParser(description="Split WAV recordings into short speech clips.",
                                      formatter_class=argparse.ArgumentDefaultsHelpFormatter)
     parser.add_argument("input", type=Path, help="WAV file or directory; recursive search")
     parser.add_argument("output", type=Path, help="New or empty output directory")
