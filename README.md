@@ -74,3 +74,22 @@ This project uses machine learning to decide whether a person is allowed to ente
 
   Audio recordings and chunks are stored on Google Drive. Generated spectrograms are stored locally and are not committed to the repository. Selected example PDFs can be added to GitHub.
 
+### Audio normalization
+
+`normalize_audio.py` uses the manifest from `prepare_data.py` to save normalized 16 kHz mono WAV clips and a new manifest with the original labels and data splits.
+
+```bash
+python m1/training/normalize_audio.py --csv prepared_data/manifest.csv --output data/normalized
+```
+
+### Training with audio augmentation
+
+`train.py` can apply noise, time shifts and reverberation to training clips. Validation and test clips stay clean.
+
+```bash
+# Without augmentation
+python m1/training/train.py --csv data/normalized/manifest.csv --output results/normalized
+
+# With a 50% chance of each effect per clip
+python m1/training/train.py --csv data/normalized/manifest.csv --output results/augmented --noise-probability 0.5 --time-shift-probability 0.5 --reverb-probability 0.5
+```
