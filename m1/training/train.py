@@ -6,75 +6,50 @@ import random
 from pathlib import Path
 
 import numpy as np
-import soundfile as sf
-from scipy.signal import resample_poly
 import torch
 from torch import nn
 from torch.utils.data import DataLoader, Dataset
 from torchaudio.transforms import MelSpectrogram
 
+from augmentation import add_noise, apply_reverb, time_shift
 from batching import RatioBatchSampler
 from metrics import best_f1_threshold, metrics
+from normalize_audio import SR, load_segment, normalize_baseline, read_data
 
 BASE = Path(__file__).resolve().parent
-SR = 16000
 SECONDS = 2
 
 
-def read_data(filename):
-    filename = Path(filename).resolve()
-    with filename.open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
-    groups, files, segments = {}, {}, set()
-    for row in rows:
-        row["path"] = str((filename.parent / row["path"]).resolve())
-        row["label"] = int(row["label"])
-        row["start_frame"] = int(row.get("start_frame") or 0)
-        row["num_frames"] = int(row["num_frames"]) if row.get("num_frames") else -1
-        if row["label"] not in (0, 1) or row["split"] not in ("train", "val", "test"):
-            raise ValueError("Expected labels 0/1 and splits train/val/test")
-        if row["start_frame"] < 0 or row["num_frames"] == 0 or row["num_frames"] < -1:
-            raise ValueError("Invalid audio segment")
-        segment = (row["path"], row["start_frame"], row["num_frames"])
-        if segment in segments:
-            raise ValueError(f"Repeated audio segment: {segment}")
-        segments.add(segment)
-        for mapping, key in [(groups, row["group_id"]), (files, row["path"])]:
-            if mapping.setdefault(key, row["split"]) != row["split"]:
-                raise ValueError(f"Audio source occurs in multiple splits: {key}")
-    subsets = {split: [r for r in rows if r["split"] == split]
-               for split in ("train", "val", "test")}
-    for split, subset in subsets.items():
-        if {r["label"] for r in subset} != {0, 1}:
-            raise ValueError(f"Both classes are required in {split}")
-    return subsets
-
-
 class AudioDataset(Dataset):
-    def __init__(self, rows, training=False):
+    def __init__(self, rows, training=False, noise_probability=0.0,
+                 reverb_probability=0.0, time_shift_probability=0.0):
         self.rows = rows
         self.training = training
+        self.noise_probability = noise_probability if training else 0.0
+        self.reverb_probability = reverb_probability if training else 0.0
+        self.time_shift_probability = time_shift_probability if training else 0.0
 
     def __len__(self):
         return len(self.rows)
 
     def __getitem__(self, index):
         row = self.rows[index]
-        x, sr = sf.read(row["path"], start=row["start_frame"], frames=row["num_frames"],
-                        dtype="float32", always_2d=True)
-        if len(x) == 0 or not np.isfinite(x).all():
-            raise ValueError(f"Invalid audio: {row['path']}")
-        x = x.mean(axis=1)
-        if sr != SR:
-            divisor = math.gcd(sr, SR)
-            x = resample_poly(x, SR // divisor, sr // divisor)
+        x = load_segment(row)
         length = SR * SECONDS
         if len(x) > length:
             start = random.randint(0, len(x) - length) if self.training else (len(x) - length) // 2
             x = x[start:start + length]
-        x = x - x.mean()
-        x = x * (0.1 / max(float(np.sqrt(np.mean(x ** 2))), 1e-4))
+        if not row.get("normalization"):
+            x = normalize_baseline(x)
+        if self.noise_probability > 0 and np.random.random() < self.noise_probability:
+            x = add_noise(x, snr_db=np.random.uniform(10, 30))
+        # Use the padded space for delayed speech and reflection tails.
         x = np.pad(x, (0, max(0, length - len(x))))
+        if self.time_shift_probability > 0 and np.random.random() < self.time_shift_probability:
+            max_shift = round(0.2 * SR)
+            x = time_shift(x, np.random.randint(-max_shift, max_shift + 1))
+        if self.reverb_probability > 0 and np.random.random() < self.reverb_probability:
+            x = apply_reverb(x, decay_seconds=np.random.uniform(0.1, 0.5))
         return torch.from_numpy(x.astype(np.float32)), torch.tensor(row["label"], dtype=torch.float32)
 
 
@@ -140,6 +115,13 @@ def save_plot(history, filename):
     plt.close(fig)
 
 
+def probability(value):
+    value = float(value)
+    if not 0 <= value <= 1:
+        raise argparse.ArgumentTypeError("probability must be between 0 and 1")
+    return value
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", type=Path, default=BASE / "prepared_data" / "manifest.csv")
@@ -148,6 +130,12 @@ def main():
     parser.add_argument("--batch-size", type=int, default=64)
     parser.add_argument("--workers", type=int, default=0)
     parser.add_argument("--lr", type=float, default=0.001)
+    parser.add_argument("--noise-probability", type=probability, default=0.0,
+                        help="Chance of adding Gaussian noise at 10–30 dB SNR per training clip")
+    parser.add_argument("--reverb-probability", type=probability, default=0.0,
+                        help="Chance of adding room reverb with a 0.1–0.5 s decay per training clip")
+    parser.add_argument("--time-shift-probability", type=probability, default=0.0,
+                        help="Chance of shifting a training clip by up to 200 ms in either direction")
     parser.add_argument("--device", choices=["cuda", "cpu"], default="cuda")
     args = parser.parse_args()
     if args.epochs < 1 or args.workers < 0 or not math.isfinite(args.lr) or args.lr <= 0:
@@ -163,8 +151,11 @@ def main():
     subsets = read_data(args.csv)
     sampler = RatioBatchSampler([r["label"] for r in subsets["train"]], args.batch_size)
     loader_options = dict(num_workers=args.workers, pin_memory=device.type == "cuda")
-    train_loader = DataLoader(AudioDataset(subsets["train"], training=True),
-                              batch_sampler=sampler, **loader_options)
+    train_dataset = AudioDataset(
+        subsets["train"], training=True, noise_probability=args.noise_probability,
+        reverb_probability=args.reverb_probability, time_shift_probability=args.time_shift_probability,
+    )
+    train_loader = DataLoader(train_dataset, batch_sampler=sampler, **loader_options)
     evaluation_loaders = {
         split: DataLoader(AudioDataset(rows), batch_size=args.batch_size, **loader_options)
         for split, rows in subsets.items()
