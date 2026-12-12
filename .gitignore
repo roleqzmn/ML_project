@@ -8,3 +8,7 @@ __pycache__/
 data/downloads/
 
 .ipynb_checkpoints/
+
+spectrograms/npy/
+data/normalized/
+results/
