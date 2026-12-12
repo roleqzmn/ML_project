@@ -102,8 +102,8 @@ def save_plot(history, filename):
     ]
     fig, axes = plt.subplots(1, 3, figsize=(14, 4.5), constrained_layout=True)
     for axis, (train_key, val_key, title) in zip(axes, panels):
-        axis.plot(epochs, [row[train_key] for row in history], label="Trening", color="#2563eb", linewidth=2)
-        axis.plot(epochs, [row[val_key] for row in history], label="Walidacja", color="#ea580c", linewidth=2)
+        axis.plot(epochs, [row[train_key] for row in history], label="Trening", color="#2563eb", linewidth=2, marker="o")
+        axis.plot(epochs, [row[val_key] for row in history], label="Walidacja", color="#ea580c", linewidth=2, marker="o")
         axis.set(title=title, xlabel="Epoka", ylabel=title)
         axis.xaxis.set_major_locator(MaxNLocator(integer=True))
         axis.grid(alpha=0.2)
