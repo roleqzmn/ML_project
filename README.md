@@ -74,6 +74,8 @@ This project uses machine learning to decide whether a person is allowed to ente
 
   Audio recordings and chunks are stored on Google Drive. Generated spectrograms are stored locally and are not committed to the repository. Selected example PDFs can be added to GitHub.
 
+## Milestone 2
+
 ### Audio normalization
 
 `normalize_audio.py` uses the manifest from `prepare_data.py` to save normalized 16 kHz mono WAV clips and a new manifest with the original labels and data splits.
@@ -92,4 +94,85 @@ python m1/training/train.py --csv data/normalized/manifest.csv --output results/
 
 # With a 50% chance of each effect per clip
 python m1/training/train.py --csv data/normalized/manifest.csv --output results/augmented --noise-probability 0.5 --time-shift-probability 0.5 --reverb-probability 0.5
+```
+
+### Evaluation & Metrics
+
+The evaluation module evaluates the model at both chunk
+and recording levels using the original recording IDs
+(`group_id`).
+
+`metrics.py` provides functions for:
+
+- Calculating accuracy per recording as the proportion
+  of correctly classified chunks.
+- Aggregating chunk predictions by calculating the mean
+  of their sigmoid scores.
+- Calculating recording-level accuracy, macro-F1,
+  balanced accuracy, FAR and FRR.
+
+Classification thresholds for chunk-level and
+recording-level predictions are selected using the
+validation set.
+
+- **Usage:**
+
+  Evaluation is performed automatically at the end of
+  training for the training, validation and test sets.
+
+  To evaluate an existing model without retraining:
+
+  ```bash
+  python m1/training/evaluate_checkpoint.py \
+      --csv data/normalized/manifest.csv \
+      --checkpoint results/normalized/model.pt \
+      --output results/normalized_evaluation \
+      --device cpu
+  ```
+
+- **Output:**
+
+  The evaluation module generates:
+
+  - `metrics.json`: chunk-level and recording-level metrics.
+  - `recordings_train.csv`, `recordings_val.csv` and
+    `recordings_test.csv`: individual recording scores,
+    predictions and accuracies.
+  - `confusion_chunks_*.png`: chunk-level confusion matrices.
+  - `confusion_recordings_*.png`: recording-level confusion
+    matrices.
+  - `comparison_*.png`: comparison of chunk-level and
+    recording-level metrics.
+
+### Model comparison
+
+`evaluation.py` allows comparison of multiple trained
+models using their generated evaluation results.
+
+- **Usage:**
+
+  ```bash
+  python m1/training/evaluation.py \
+      results/normalized \
+      results/augmented \
+      --output results/comparison \
+      --split val
+  ```
+
+- **Output:**
+
+  Comparison tables and plots containing accuracy,
+  macro-F1, balanced accuracy, FAR and FRR for each model.
+
+### Evaluation tests
+
+`test_evaluation.py` contains unit tests for recording-level
+aggregation, accuracy calculation, input validation,
+and generation of evaluation results.
+
+To run the tests from the repository root:
+
+```bash
+cd m1/training
+python -m unittest test_evaluation
 ```
