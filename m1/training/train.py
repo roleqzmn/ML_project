@@ -15,6 +15,7 @@ from augmentation import add_noise, apply_reverb, time_shift
 from batching import RatioBatchSampler
 from metrics import best_f1_threshold, metrics
 from normalize_audio import SR, load_segment, normalize_baseline, read_data
+from evaluation import save_evaluation
 
 BASE = Path(__file__).resolve().parent
 SECONDS = 2
@@ -212,14 +213,18 @@ def main():
     save_plot(history, args.output / "training.png")
     saved = torch.load(checkpoint, map_location=device, weights_only=True)
     model.load_state_dict(saved["model"])
-    report = dict(best_epoch=saved["epoch"], threshold=saved["threshold"], splits={})
-    for split, loader in evaluation_loaders.items():
-        labels, scores, loss = evaluate(model, loader, device, loss_fn)
-        result = metrics(labels, scores, saved["threshold"])
-        result["loss"] = loss
-        report["splits"][split] = result
-        print(f"{split}: accuracy={result['accuracy']:.4f}, macro-F1={result['macro_f1']:.4f}", flush=True)
-    (args.output / "metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    predictions = {
+        split: evaluate(model, loader, device, loss_fn)
+        for split, loader in evaluation_loaders.items()
+    }
+
+    save_evaluation(
+        predictions,
+        subsets,
+        saved["threshold"],
+        args.output,
+        saved["epoch"]
+    )
     (args.output / "settings.json").write_text(json.dumps(vars(args), indent=2, default=str), encoding="utf-8")
     print(f"Saved: {args.output}", flush=True)
 
