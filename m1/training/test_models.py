@@ -11,7 +11,7 @@ from train import OPTIMIZERS, create_scheduler, optimizer_options, possible_over
 
 class BaselineTests(unittest.TestCase):
     def test_original_checkpoint(self):
-        path = Path(__file__).parent / "results" / "model.pt"
+        path = Path(__file__).parent / "results_m1" / "model.pt"
         checkpoint = torch.load(path, map_location="cpu", weights_only=True)
         model = create_model(checkpoint.get("model_name", "baseline")).eval()
         self.assertIsInstance(model, BaselineCNN)
