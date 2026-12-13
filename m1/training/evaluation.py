@@ -59,17 +59,18 @@ def ordered_predictions(labels, scores, rows):
 
 
 def save_evaluation(predictions, subsets, chunk_threshold, output, best_epoch):
-    """Save chunk and recording metrics for all splits using validation-only thresholds.
+    """Save chunk and recording metrics for the supplied splits using validation-only thresholds.
 
     predictions maps split -> (labels, sigmoid scores, loss). Evaluation loaders
     must be sequential, without shuffling, replacement or augmentation.
     """
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
-    groups = {s: ordered_predictions(*predictions[s][:2], subsets[s]) for s in SPLITS}
+    splits = SPLITS if "test" in subsets else ("train", "val")
+    groups = {s: ordered_predictions(*predictions[s][:2], subsets[s]) for s in splits}
     # Each source recording must belong to exactly one split.
     seen = set()
-    for split in SPLITS:
+    for split in splits:
         split_ids = set(groups[split])
         if seen & split_ids:
             raise ValueError("A source recording occurs in multiple splits")
@@ -80,7 +81,7 @@ def save_evaluation(predictions, subsets, chunk_threshold, output, best_epoch):
     report = dict(best_epoch=best_epoch, threshold=chunk_threshold,
                   recording_threshold=recording_threshold, aggregation="mean_sigmoid",
                   splits={}, recording_splits={})
-    for split in SPLITS:
+    for split in splits:
         labels, scores, loss = predictions[split]
         ids = groups[split]
         chunk = metrics(labels, scores, chunk_threshold)

@@ -8,7 +8,8 @@ from torch.utils.data import DataLoader
 
 from evaluation import save_evaluation
 from metrics import best_f1_threshold
-from train import AudioDataset, CNN, SECONDS, SR, evaluate, read_data
+from models import create_model
+from train import AudioDataset, SECONDS, SR, evaluate, read_data
 
 
 def main():
@@ -30,7 +31,8 @@ def main():
     checkpoint = torch.load(args.checkpoint, map_location=device, weights_only=True)
     if checkpoint.get("sample_rate") != SR or checkpoint.get("seconds") != SECONDS:
         raise ValueError("Checkpoint audio settings do not match this CNN")
-    model = CNN().to(device)
+    model = create_model(checkpoint.get("model_name", "baseline"),
+                         **checkpoint.get("model_options", {})).to(device)
     model.load_state_dict(checkpoint["model"])
     subsets = read_data(args.csv)
     loaders = {split: DataLoader(AudioDataset(rows), batch_size=args.batch_size,
