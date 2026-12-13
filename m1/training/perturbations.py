@@ -3,7 +3,7 @@ import zlib
 from dataclasses import dataclass
 
 import numpy as np
-from scipy.signal import fftconvolve
+from scipy.signal import butter, fftconvolve, resample_poly, sosfilt
 
 from normalize_audio import MAX_PEAK, SR
 
@@ -15,6 +15,7 @@ class Condition:
     noise: str | None = None
     snr_db: float | None = None
     rt60: float | None = None
+    mic: str | None = None
 
     @property
     def name(self):
@@ -23,6 +24,8 @@ class Condition:
             parts.append(f"{self.noise}_{self.snr_db:g}dB")
         if self.rt60:
             parts.append(f"reverb_{self.rt60:g}s")
+        if self.mic:
+            parts.append(f"mic_{self.mic}")
         return "+".join(parts) or "clean"
 
 
@@ -61,6 +64,19 @@ def room_impulse(rt60, rng):
     return impulse
 
 
+def microphone(audio, kind):
+    if kind == "phone":
+        narrowband = resample_poly(resample_poly(audio, 1, 2), 2, 1)[:len(audio)]
+        return sosfilt(butter(4, 300, "highpass", fs=SR, output="sos"), narrowband)
+    if kind == "laptop":
+        return sosfilt(butter(4, [200, 6000], "bandpass", fs=SR, output="sos"), audio)
+    if kind == "muffled":
+        return sosfilt(butter(4, 1500, "lowpass", fs=SR, output="sos"), audio)
+    if kind == "clipped":
+        return np.clip(audio * 5, -MAX_PEAK, MAX_PEAK)
+    raise ValueError(f"Unknown microphone: {kind}")
+
+
 def perturb(audio, condition, key, babble_pool):
     if condition.name == "clean":
         return audio
@@ -72,6 +88,8 @@ def perturb(audio, condition, key, babble_pool):
     elif condition.noise:
         noise = colored_noise(len(audio), NOISE_COLORS[condition.noise], rng)
         audio = mix_at_snr(audio, noise, condition.snr_db)
+    if condition.mic:
+        audio = microphone(audio, condition.mic)
     peak = np.max(np.abs(audio))
     if peak > MAX_PEAK:
         audio = audio * (MAX_PEAK / peak)

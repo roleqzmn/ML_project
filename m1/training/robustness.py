@@ -17,11 +17,13 @@ from train import CNN, SECONDS
 NOISES = ("white", "pink", "babble")
 SNRS = (30, 20, 15, 10, 5, 0)
 RT60S = (0.2, 0.4, 0.7, 1.0, 1.5)
+MICS = ("phone", "laptop", "muffled", "clipped")
 CONDITIONS = [
     Condition(),
     *[Condition(noise=n, snr_db=s) for n in NOISES for s in SNRS],
     *[Condition(rt60=t) for t in RT60S],
     *[Condition(noise="babble", snr_db=s, rt60=t) for s in (20, 10) for t in (0.4, 1.0)],
+    *[Condition(mic=m) for m in MICS],
 ]
 FIELDS = ["model", "condition", "level", "FAR", "FRR", "EER", "macro_f1", "threshold"]
 
@@ -111,6 +113,24 @@ def plot(results, level, filename):
     plt.close(fig)
 
 
+def plot_microphones(results, level, filename):
+    names = ["clean", *[Condition(mic=m).name for m in MICS]]
+    models = list(dict.fromkeys(r["model"] for r in results))
+    table = {(r["model"], r["condition"]): r for r in results if r["level"] == level}
+    width = 0.8 / len(models)
+    fig, axes = plt.subplots(1, 3, figsize=(14, 4), constrained_layout=True)
+    for axis, metric in zip(axes, ("FAR", "FRR", "EER")):
+        for i, model in enumerate(models):
+            positions = np.arange(len(names)) + (i - (len(models) - 1) / 2) * width
+            axis.bar(positions, [table[model, n][metric] for n in names], width, label=model)
+        axis.set_xticks(range(len(names)), ["clean", *MICS])
+        axis.set(title=f"microphone: {metric}")
+        axis.grid(axis="y", alpha=0.2)
+    axes[0].legend()
+    fig.savefig(filename, dpi=160, facecolor="white")
+    plt.close(fig)
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", type=Path, required=True)
@@ -136,6 +156,7 @@ def main():
         writer.writerows(results)
     for level in ("chunks", "recordings"):
         plot(results, level, args.output / f"robustness_{level}.png")
+        plot_microphones(results, level, args.output / f"microphones_{level}.png")
     print(f"Saved: {args.output}")
 
 
