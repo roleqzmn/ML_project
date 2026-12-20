@@ -96,6 +96,110 @@ python m1/training/train.py --csv data/normalized/manifest.csv --output results/
 python m1/training/train.py --csv data/normalized/manifest.csv --output results/augmented --noise-probability 0.5 --time-shift-probability 0.5 --reverb-probability 0.5
 ```
 
+### CNN variants
+
+All models convert 2 s of 16 kHz mono audio to a standardized 64 × 201 log-Mel spectrogram.
+The baseline uses three 3 × 3 convolution blocks with 16, 32 and 64 channels.
+Each block ends with 2 × 2 max pooling. Adaptive average pooling to 4 × 1 feeds a
+64-unit hidden layer and a single output logit.
+
+| Run | Arguments for `train.py` | Architecture |
+| --- | --- | --- |
+| E0 | `--model baseline` | Original CNN without batch normalization (BN) or dropout. |
+| E1 | `--model improved --batch-norm before --dropout 0` | BN before each convolutional ReLU. |
+| E2 | `--model improved --batch-norm after --dropout 0` | BN after each convolutional ReLU. |
+| E3 | `--model improved --batch-norm none --dropout 0.3` | Dropout after the hidden classifier ReLU. |
+| E4 | `--model improved --batch-norm before --dropout 0.3` | E1 with classifier dropout. |
+| E5 | `--model improved --batch-norm after --dropout 0.3` | E2 with classifier dropout. |
+| E6 | `--model deep --variant standard` | Adds a fourth block with 128 channels to E4. |
+| E7 | `--model deep --variant double` | Two convolutions per E4 block, with three pooling steps. |
+| E8 | `--model deep --variant wide` | Doubles E4 block widths to 32, 64 and 128 channels. |
+| E9 | `--model residual` | Adds a skip connection across both convolutions in each E7 block. |
+
+DeepCNN and ResidualCNN use BN before ReLU and classifier dropout of 0.3 by default.
+E9 adds the block input to the second convolution's normalized output before the final ReLU.
+Zero-padding the shortcut along the channel axis keeps E7 and E9 at 88,753 trainable parameters each.
+Use the same manifest and a separate output directory for each run.
+
+```bash
+python m1/training/train.py --csv data/normalized/manifest.csv --model deep --variant double --output results/E7
+python m1/training/train.py --csv data/normalized/manifest.csv --model residual --output results/E9
+```
+
+### Optimizers
+
+The default is Adam with `--lr 0.001` and no weight decay. SGD accepts `--momentum` (default 0).
+Adam adds the L2 penalty to the gradient. AdamW applies weight decay separately (default 0.01).
+The saved `settings.json` records the effective values.
+
+Use `--model improved` (E4) for all runs below and keep the data, seed and training budget fixed.
+
+| Run | Additional arguments | Comparison |
+| --- | --- | --- |
+| E10 | `--optimizer sgd` | Plain SGD vs Adam (E4) at the same learning rate |
+| E11 | `--optimizer sgd --momentum 0.9` | Momentum vs E10 |
+| E12 | `--optimizer adam --weight-decay 0.01` | L2 penalty vs E4 |
+| E13 | `--optimizer adamw --weight-decay 0.01` | Decoupled decay vs E12 at the same coefficient |
+| E14 | `--optimizer sgd --momentum 0.9 --lr 0.01` | Larger learning rate vs E11 |
+
+### Learning rate schedules and early stopping
+
+E4 uses Adam at a fixed learning rate of 0.001 for 20 epochs. Add these flags to the E4 command.
+
+| Run | Additional arguments | Behavior |
+| --- | --- | --- |
+| E15 | `--scheduler plateau` | Halve the rate after three consecutive epochs without a higher validation macro-F1. |
+| E16 | `--scheduler cosine` | Follow a cosine curve toward zero over the planned epochs. |
+| E17 | `--early-stop-patience 6` | Stop after six consecutive epochs without a higher validation macro-F1. |
+| E18 | `--scheduler plateau --early-stop-patience 6` | Give the reduced rate three epochs to improve the score before stopping. |
+
+Both features are off by default. The `lr` column in `history.csv` records the rate used each epoch.
+Final evaluation loads the checkpoint with the highest chunk-level validation macro-F1.
+The loss-based overfitting warning is independent of early stopping.
+
+### Hidden activations and initialization
+
+Use E4 (`--model improved`) for this grid. DeepCNN and ResidualCNN support the same options.
+The baseline keeps ReLU and PyTorch defaults.
+
+| `--activation` | `--init default` | `--init xavier` | `--init he` |
+| --- | --- | --- | --- |
+| `relu` | E4 | E19 | E20 |
+| `leaky_relu` | E21 | E22 | E23 |
+| `sigmoid` | E24 | E25 | E26 |
+
+The activation applies to convolution blocks and the hidden classifier layer. LeakyReLU uses a
+negative slope of 0.01. Xavier uniform (gain 1) and He uniform (fan-in, ReLU gain) change only
+hidden convolution and linear weights. Biases, BatchNorm parameters and the final logit layer
+keep their original initialization. A fixed gain within each column isolates the activation change.
+
+```bash
+python m1/training/train.py --csv data/normalized/manifest.csv --model improved --activation leaky_relu --init he --output results/E23
+```
+
+### Running experiments
+
+Run from the repository root with the same three-split manifest for every experiment.
+The runner checks the manifest and passes `--skip-test` to training. It loads audio and
+reports metrics only for train and validation. Use `evaluate_checkpoint.py` for the final test.
+
+```bash
+# Preview a selection without training or writing files
+python m1/training/experiments.py --runs E0-E9,E13 --dry-run
+
+# Run the architecture comparison
+python m1/training/experiments.py --csv data/normalized/manifest.csv --runs E0-E9 --workers 2
+
+# Complete all E0-E26 runs, skipping finished experiments
+python m1/training/experiments.py --csv data/normalized/manifest.csv --workers 2
+```
+
+Each run has its own folder under `results/experiments`. The runner updates `summary.csv`
+after each run with elapsed seconds, epochs, first overfitting warning and validation
+metrics for chunks and recordings. Keep `series.json` to resume. An interrupted run
+restarts at epoch 1. Use a fresh `--output` directory if the manifest, audio, training
+code or shared settings change. The runner checks the manifest hash but does not hash audio.
+
 ### Evaluation & Metrics
 
 The evaluation module evaluates the model at both chunk
@@ -117,7 +221,7 @@ validation set.
 
 - **Usage:**
 
-  Evaluation is performed automatically at the end of
+  By default, train.py runs evaluation at the end of
   training for the training, validation and test sets.
 
   To evaluate an existing model without retraining:

@@ -1,0 +1,5063 @@
+[13/12/2026 21:34:26.44] Start E0-E26. Normalized audio 16 kHz.
+[1/27] E0 --model baseline
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 39,809
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.4766, train acc=0.9726, val acc=0.9647, train macro-F1=0.8823, val macro-F1=0.8424
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.1706, train acc=0.9856, val acc=0.9762, train macro-F1=0.9357, val macro-F1=0.8890
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1243, train acc=0.9869, val acc=0.9789, train macro-F1=0.9423, val macro-F1=0.9025
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0989, train acc=0.9877, val acc=0.9786, train macro-F1=0.9461, val macro-F1=0.9030
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0830, train acc=0.9901, val acc=0.9795, train macro-F1=0.9564, val macro-F1=0.9041
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0630, train acc=0.9888, val acc=0.9795, train macro-F1=0.9507, val macro-F1=0.9097
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0603, train acc=0.9891, val acc=0.9803, train macro-F1=0.9531, val macro-F1=0.9143
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0473, train acc=0.9936, val acc=0.9807, train macro-F1=0.9712, val macro-F1=0.9101
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0431, train acc=0.9946, val acc=0.9804, train macro-F1=0.9757, val macro-F1=0.9062
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: possible overfitting for 3 epochs (train eval loss=0.0282, val loss=0.1265)
+Epoch 10: lr=0.001, loss=0.0389, train acc=0.9929, val acc=0.9824, train macro-F1=0.9687, val macro-F1=0.9210
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0332, train acc=0.9961, val acc=0.9849, train macro-F1=0.9823, val macro-F1=0.9302
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0242, train acc=0.9971, val acc=0.9841, train macro-F1=0.9868, val macro-F1=0.9249
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0274, train acc=0.9950, val acc=0.9855, train macro-F1=0.9777, val macro-F1=0.9345
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0199, train acc=0.9942, val acc=0.9843, train macro-F1=0.9742, val macro-F1=0.9312
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0152, train acc=0.9962, val acc=0.9847, train macro-F1=0.9826, val macro-F1=0.9299
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0158, train acc=0.9959, val acc=0.9849, train macro-F1=0.9815, val macro-F1=0.9300
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: possible overfitting for 3 epochs (train eval loss=0.0092, val loss=0.2671)
+Epoch 17: lr=0.001, loss=0.0161, train acc=0.9972, val acc=0.9837, train macro-F1=0.9872, val macro-F1=0.9219
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0146, train acc=0.9971, val acc=0.9844, train macro-F1=0.9868, val macro-F1=0.9276
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0086, train acc=0.9980, val acc=0.9856, train macro-F1=0.9907, val macro-F1=0.9337
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0162, train acc=0.9974, val acc=0.9837, train macro-F1=0.9881, val macro-F1=0.9235
+train: chunk F1=0.9777, recording F1=0.9614, recording accuracy=0.9993
+val: chunk F1=0.9345, recording F1=0.8323, recording accuracy=0.9958
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E0
+E0: 723.41 s, validation recording macro-F1=0.8323
+[2/27] E1 --model improved --batch-norm before --dropout 0
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1792, train acc=0.9835, val acc=0.9683, train macro-F1=0.9264, val macro-F1=0.8581
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0591, train acc=0.9915, val acc=0.9815, train macro-F1=0.9613, val macro-F1=0.9124
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0409, train acc=0.9928, val acc=0.9844, train macro-F1=0.9680, val macro-F1=0.9295
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0367, train acc=0.9882, val acc=0.9768, train macro-F1=0.9471, val macro-F1=0.8896
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0218, train acc=0.9951, val acc=0.9861, train macro-F1=0.9782, val macro-F1=0.9360
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0085, val loss=0.1901)
+Epoch 06: lr=0.001, loss=0.0178, train acc=0.9963, val acc=0.9858, train macro-F1=0.9832, val macro-F1=0.9335
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0178, train acc=0.9964, val acc=0.9862, train macro-F1=0.9836, val macro-F1=0.9357
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0118, train acc=0.9966, val acc=0.9849, train macro-F1=0.9847, val macro-F1=0.9302
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0220, train acc=0.9967, val acc=0.9844, train macro-F1=0.9851, val macro-F1=0.9265
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0141, train acc=0.9983, val acc=0.9852, train macro-F1=0.9920, val macro-F1=0.9295
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0126, train acc=0.9991, val acc=0.9882, train macro-F1=0.9958, val macro-F1=0.9446
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0072, train acc=0.9972, val acc=0.9853, train macro-F1=0.9870, val macro-F1=0.9304
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0181, train acc=0.9993, val acc=0.9874, train macro-F1=0.9966, val macro-F1=0.9417
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0024, train acc=0.9997, val acc=0.9877, train macro-F1=0.9987, val macro-F1=0.9427
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0169, train acc=0.9944, val acc=0.9846, train macro-F1=0.9750, val macro-F1=0.9286
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0095, train acc=0.9974, val acc=0.9853, train macro-F1=0.9881, val macro-F1=0.9315
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0091, train acc=0.9988, val acc=0.9856, train macro-F1=0.9944, val macro-F1=0.9312
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0161, train acc=0.9968, val acc=0.9847, train macro-F1=0.9855, val macro-F1=0.9324
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0032, train acc=0.9969, val acc=0.9856, train macro-F1=0.9860, val macro-F1=0.9339
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0055, train acc=0.9953, val acc=0.9852, train macro-F1=0.9789, val macro-F1=0.9352
+train: chunk F1=0.9958, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9446, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E1
+E1: 860.82 s, validation recording macro-F1=0.9442
+[3/27] E2 --model improved --batch-norm after --dropout 0
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1383, train acc=0.9899, val acc=0.9764, train macro-F1=0.9549, val macro-F1=0.8969
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0340, train acc=0.9980, val acc=0.9859, train macro-F1=0.9907, val macro-F1=0.9336
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0209, train acc=0.9965, val acc=0.9853, train macro-F1=0.9840, val macro-F1=0.9294
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0161, train acc=0.9953, val acc=0.9838, train macro-F1=0.9783, val macro-F1=0.9209
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0133, train acc=0.9972, val acc=0.9840, train macro-F1=0.9869, val macro-F1=0.9232
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0220, train acc=0.9951, val acc=0.9852, train macro-F1=0.9779, val macro-F1=0.9324
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 7: possible overfitting for 3 epochs (train eval loss=0.0010, val loss=0.2247)
+Epoch 07: lr=0.001, loss=0.0036, train acc=0.9985, val acc=0.9876, train macro-F1=0.9931, val macro-F1=0.9425
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0007, train acc=0.9990, val acc=0.9882, train macro-F1=0.9955, val macro-F1=0.9455
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0003, train acc=0.9999, val acc=0.9882, train macro-F1=0.9993, val macro-F1=0.9443
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0002, train acc=0.9998, val acc=0.9880, train macro-F1=0.9991, val macro-F1=0.9446
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0001, train acc=1.0000, val acc=0.9879, train macro-F1=0.9998, val macro-F1=0.9424
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0250, train acc=0.9987, val acc=0.9876, train macro-F1=0.9938, val macro-F1=0.9413
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0044, train acc=0.9961, val acc=0.9859, train macro-F1=0.9818, val macro-F1=0.9378
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0121, train acc=0.9989, val acc=0.9889, train macro-F1=0.9951, val macro-F1=0.9479
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0011, train acc=0.9999, val acc=0.9888, train macro-F1=0.9996, val macro-F1=0.9463
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0094, train acc=0.9985, val acc=0.9876, train macro-F1=0.9931, val macro-F1=0.9425
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0008, train acc=0.9999, val acc=0.9888, train macro-F1=0.9996, val macro-F1=0.9472
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0005, train acc=0.9998, val acc=0.9880, train macro-F1=0.9991, val macro-F1=0.9434
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0001, train acc=1.0000, val acc=0.9891, train macro-F1=0.9998, val macro-F1=0.9482
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0001, train acc=0.9997, val acc=0.9888, train macro-F1=0.9987, val macro-F1=0.9474
+train: chunk F1=0.9998, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9482, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E2
+E2: 914.89 s, validation recording macro-F1=0.9442
+[4/27] E3 --model improved --batch-norm none --dropout 0.3
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 39,809
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.5336, train acc=0.9707, val acc=0.9605, train macro-F1=0.8664, val macro-F1=0.8149
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.1983, train acc=0.9828, val acc=0.9722, train macro-F1=0.9269, val macro-F1=0.8737
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1244, train acc=0.9860, val acc=0.9777, train macro-F1=0.9393, val macro-F1=0.8975
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.1029, train acc=0.9852, val acc=0.9738, train macro-F1=0.9374, val macro-F1=0.8851
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0807, train acc=0.9900, val acc=0.9746, train macro-F1=0.9556, val macro-F1=0.8778
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0656, train acc=0.9881, val acc=0.9768, train macro-F1=0.9484, val macro-F1=0.8997
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0649, train acc=0.9893, val acc=0.9779, train macro-F1=0.9533, val macro-F1=0.9023
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0541, train acc=0.9924, val acc=0.9803, train macro-F1=0.9664, val macro-F1=0.9082
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0442, train acc=0.9911, val acc=0.9797, train macro-F1=0.9612, val macro-F1=0.9087
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: possible overfitting for 3 epochs (train eval loss=0.0190, val loss=0.1476)
+Epoch 10: lr=0.001, loss=0.0383, train acc=0.9923, val acc=0.9816, train macro-F1=0.9660, val macro-F1=0.9168
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0339, train acc=0.9914, val acc=0.9835, train macro-F1=0.9626, val macro-F1=0.9277
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0269, train acc=0.9943, val acc=0.9816, train macro-F1=0.9746, val macro-F1=0.9143
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0259, train acc=0.9951, val acc=0.9856, train macro-F1=0.9779, val macro-F1=0.9345
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: possible overfitting for 3 epochs (train eval loss=0.0288, val loss=0.1394)
+Epoch 14: lr=0.001, loss=0.0218, train acc=0.9914, val acc=0.9806, train macro-F1=0.9624, val macro-F1=0.9148
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0245, train acc=0.9942, val acc=0.9847, train macro-F1=0.9740, val macro-F1=0.9316
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0165, train acc=0.9948, val acc=0.9837, train macro-F1=0.9765, val macro-F1=0.9250
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0143, train acc=0.9950, val acc=0.9838, train macro-F1=0.9777, val macro-F1=0.9267
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0145, train acc=0.9975, val acc=0.9838, train macro-F1=0.9885, val macro-F1=0.9226
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0179, train acc=0.9949, val acc=0.9827, train macro-F1=0.9769, val macro-F1=0.9205
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0121, train acc=0.9979, val acc=0.9838, train macro-F1=0.9903, val macro-F1=0.9222
+train: chunk F1=0.9779, recording F1=0.9442, recording accuracy=0.9990
+val: chunk F1=0.9345, recording F1=0.8325, recording accuracy=0.9969
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E3
+E3: 899.14 s, validation recording macro-F1=0.8325
+[5/27] E4 --model improved
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1903, train acc=0.9797, val acc=0.9674, train macro-F1=0.9081, val macro-F1=0.8547
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0613, train acc=0.9882, val acc=0.9821, train macro-F1=0.9480, val macro-F1=0.9215
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0442, train acc=0.9901, val acc=0.9829, train macro-F1=0.9560, val macro-F1=0.9222
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0362, train acc=0.9919, val acc=0.9818, train macro-F1=0.9639, val macro-F1=0.9136
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0243, train acc=0.9971, val acc=0.9873, train macro-F1=0.9866, val macro-F1=0.9405
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0241, train acc=0.9967, val acc=0.9841, train macro-F1=0.9848, val macro-F1=0.9230
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0250, train acc=0.9974, val acc=0.9870, train macro-F1=0.9879, val macro-F1=0.9382
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0236, train acc=0.9970, val acc=0.9843, train macro-F1=0.9861, val macro-F1=0.9232
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0188, train acc=0.9975, val acc=0.9901, train macro-F1=0.9887, val macro-F1=0.9550
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0145, train acc=0.9983, val acc=0.9859, train macro-F1=0.9922, val macro-F1=0.9329
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0135, train acc=0.9989, val acc=0.9895, train macro-F1=0.9951, val macro-F1=0.9521
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: possible overfitting for 3 epochs (train eval loss=0.0057, val loss=0.2269)
+Epoch 12: lr=0.001, loss=0.0117, train acc=0.9989, val acc=0.9861, train macro-F1=0.9951, val macro-F1=0.9324
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0099, train acc=0.9936, val acc=0.9779, train macro-F1=0.9710, val macro-F1=0.8993
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0143, train acc=0.9957, val acc=0.9877, train macro-F1=0.9804, val macro-F1=0.9460
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0093, train acc=0.9977, val acc=0.9882, train macro-F1=0.9894, val macro-F1=0.9454
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0118, train acc=0.9996, val acc=0.9862, train macro-F1=0.9980, val macro-F1=0.9337
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: possible overfitting for 3 epochs (train eval loss=0.0144, val loss=0.2119)
+Epoch 17: lr=0.001, loss=0.0086, train acc=0.9950, val acc=0.9862, train macro-F1=0.9775, val macro-F1=0.9372
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0115, train acc=0.9996, val acc=0.9844, train macro-F1=0.9982, val macro-F1=0.9254
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0019, train acc=0.9981, val acc=0.9864, train macro-F1=0.9914, val macro-F1=0.9377
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0189, train acc=0.9975, val acc=0.9865, train macro-F1=0.9885, val macro-F1=0.9366
+train: chunk F1=0.9887, recording F1=0.8521, recording accuracy=0.9967
+val: chunk F1=0.9550, recording F1=0.7989, recording accuracy=0.9958
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E4
+E4: 897.27 s, validation recording macro-F1=0.7989
+[6/27] E5 --model improved --batch-norm after --dropout 0.3
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1506, train acc=0.9927, val acc=0.9810, train macro-F1=0.9663, val macro-F1=0.9109
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0376, train acc=0.9968, val acc=0.9855, train macro-F1=0.9850, val macro-F1=0.9287
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0229, train acc=0.9968, val acc=0.9877, train macro-F1=0.9852, val macro-F1=0.9425
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0172, train acc=0.9965, val acc=0.9835, train macro-F1=0.9838, val macro-F1=0.9209
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0127, train acc=0.9991, val acc=0.9874, train macro-F1=0.9958, val macro-F1=0.9414
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0079, val loss=0.2122)
+Epoch 06: lr=0.001, loss=0.0078, train acc=0.9975, val acc=0.9852, train macro-F1=0.9883, val macro-F1=0.9296
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0067, train acc=0.9988, val acc=0.9870, train macro-F1=0.9946, val macro-F1=0.9382
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0079, train acc=0.9988, val acc=0.9865, train macro-F1=0.9942, val macro-F1=0.9371
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0154, train acc=0.9994, val acc=0.9880, train macro-F1=0.9971, val macro-F1=0.9442
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0045, train acc=0.9999, val acc=0.9867, train macro-F1=0.9993, val macro-F1=0.9363
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0092, train acc=0.9998, val acc=0.9865, train macro-F1=0.9991, val macro-F1=0.9346
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0009, train acc=1.0000, val acc=0.9891, train macro-F1=1.0000, val macro-F1=0.9479
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0003, train acc=1.0000, val acc=0.9888, train macro-F1=1.0000, val macro-F1=0.9464
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0078, train acc=0.9938, val acc=0.9809, train macro-F1=0.9721, val macro-F1=0.9120
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0121, train acc=0.9991, val acc=0.9879, train macro-F1=0.9960, val macro-F1=0.9424
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0037, train acc=0.9999, val acc=0.9885, train macro-F1=0.9993, val macro-F1=0.9447
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: possible overfitting for 3 epochs (train eval loss=0.0000, val loss=0.2604)
+Epoch 17: lr=0.001, loss=0.0015, train acc=1.0000, val acc=0.9889, train macro-F1=1.0000, val macro-F1=0.9469
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0019, train acc=0.9986, val acc=0.9847, train macro-F1=0.9933, val macro-F1=0.9292
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0107, train acc=0.9975, val acc=0.9871, train macro-F1=0.9888, val macro-F1=0.9406
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0011, train acc=0.9999, val acc=0.9880, train macro-F1=0.9996, val macro-F1=0.9450
+train: chunk F1=1.0000, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9479, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E5
+E5: 893.27 s, validation recording macro-F1=0.9442
+[7/27] E6 --model deep --variant standard
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 130,529
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1318, train acc=0.9958, val acc=0.9831, train macro-F1=0.9808, val macro-F1=0.9174
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0330, train acc=0.9930, val acc=0.9867, train macro-F1=0.9691, val macro-F1=0.9419
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0248, train acc=0.9966, val acc=0.9850, train macro-F1=0.9845, val macro-F1=0.9316
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0164, train acc=0.9979, val acc=0.9867, train macro-F1=0.9903, val macro-F1=0.9367
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 5: possible overfitting for 3 epochs (train eval loss=0.0027, val loss=0.3069)
+Epoch 05: lr=0.001, loss=0.0153, train acc=0.9980, val acc=0.9856, train macro-F1=0.9907, val macro-F1=0.9312
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0117, train acc=0.9983, val acc=0.9829, train macro-F1=0.9922, val macro-F1=0.9189
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0072, train acc=0.9987, val acc=0.9858, train macro-F1=0.9940, val macro-F1=0.9314
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0053, train acc=0.9999, val acc=0.9861, train macro-F1=0.9993, val macro-F1=0.9311
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0009, train acc=0.9931, val acc=0.9732, train macro-F1=0.9686, val macro-F1=0.8711
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0138, train acc=0.9990, val acc=0.9868, train macro-F1=0.9953, val macro-F1=0.9382
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0145, train acc=0.9976, val acc=0.9810, train macro-F1=0.9890, val macro-F1=0.9086
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: possible overfitting for 3 epochs (train eval loss=0.0029, val loss=0.4160)
+Epoch 12: lr=0.001, loss=0.0063, train acc=0.9991, val acc=0.9855, train macro-F1=0.9960, val macro-F1=0.9283
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0129, train acc=0.9985, val acc=0.9886, train macro-F1=0.9929, val macro-F1=0.9489
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0014, train acc=1.0000, val acc=0.9867, train macro-F1=0.9998, val macro-F1=0.9358
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0003, train acc=0.9995, val acc=0.9868, train macro-F1=0.9978, val macro-F1=0.9392
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0000, val loss=0.3844)
+Epoch 16: lr=0.001, loss=0.0001, train acc=1.0000, val acc=0.9862, train macro-F1=0.9998, val macro-F1=0.9345
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0000, train acc=1.0000, val acc=0.9865, train macro-F1=0.9998, val macro-F1=0.9358
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0000, train acc=1.0000, val acc=0.9862, train macro-F1=0.9998, val macro-F1=0.9347
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0000, train acc=1.0000, val acc=0.9861, train macro-F1=1.0000, val macro-F1=0.9337
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0156, train acc=0.9958, val acc=0.9852, train macro-F1=0.9811, val macro-F1=0.9332
+train: chunk F1=0.9929, recording F1=0.9442, recording accuracy=0.9990
+val: chunk F1=0.9489, recording F1=0.9161, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E6
+E6: 904.48 s, validation recording macro-F1=0.9161
+[8/27] E7 --model deep --variant double
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 88,753
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1559, train acc=0.9928, val acc=0.9818, train macro-F1=0.9679, val macro-F1=0.9177
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0358, train acc=0.9978, val acc=0.9877, train macro-F1=0.9898, val macro-F1=0.9452
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0221, train acc=0.9960, val acc=0.9844, train macro-F1=0.9814, val macro-F1=0.9239
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0196, train acc=0.9982, val acc=0.9858, train macro-F1=0.9916, val macro-F1=0.9325
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0144, train acc=0.9990, val acc=0.9859, train macro-F1=0.9953, val macro-F1=0.9324
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0063, val loss=0.2303)
+Epoch 06: lr=0.001, loss=0.0167, train acc=0.9981, val acc=0.9853, train macro-F1=0.9914, val macro-F1=0.9308
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0066, train acc=0.9995, val acc=0.9862, train macro-F1=0.9975, val macro-F1=0.9342
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0137, train acc=0.9995, val acc=0.9870, train macro-F1=0.9975, val macro-F1=0.9367
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0030, train acc=0.9959, val acc=0.9807, train macro-F1=0.9811, val macro-F1=0.9085
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0113, train acc=0.9969, val acc=0.9840, train macro-F1=0.9853, val macro-F1=0.9228
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0062, train acc=0.9999, val acc=0.9867, train macro-F1=0.9996, val macro-F1=0.9356
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0071, train acc=0.9972, val acc=0.9859, train macro-F1=0.9870, val macro-F1=0.9344
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0073, train acc=0.9932, val acc=0.9834, train macro-F1=0.9683, val macro-F1=0.9217
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0080, train acc=0.9994, val acc=0.9871, train macro-F1=0.9971, val macro-F1=0.9394
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0012, train acc=1.0000, val acc=0.9861, train macro-F1=0.9998, val macro-F1=0.9320
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0002, val loss=0.5506)
+Epoch 16: lr=0.001, loss=0.0005, train acc=1.0000, val acc=0.9862, train macro-F1=0.9998, val macro-F1=0.9327
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0002, train acc=0.9998, val acc=0.9850, train macro-F1=0.9991, val macro-F1=0.9274
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0001, train acc=1.0000, val acc=0.9864, train macro-F1=1.0000, val macro-F1=0.9331
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0000, train acc=1.0000, val acc=0.9870, train macro-F1=1.0000, val macro-F1=0.9359
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0053, train acc=0.9752, val acc=0.9671, train macro-F1=0.8847, val macro-F1=0.8414
+train: chunk F1=0.9898, recording F1=0.9282, recording accuracy=0.9987
+val: chunk F1=0.9452, recording F1=0.8995, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E7
+E7: 977.51 s, validation recording macro-F1=0.8995
+[9/27] E8 --model deep --variant wide
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 126,017
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1695, train acc=0.9881, val acc=0.9755, train macro-F1=0.9482, val macro-F1=0.8894
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0538, train acc=0.9890, val acc=0.9726, train macro-F1=0.9485, val macro-F1=0.8676
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0362, train acc=0.9934, val acc=0.9840, train macro-F1=0.9705, val macro-F1=0.9271
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0281, train acc=0.9887, val acc=0.9764, train macro-F1=0.9500, val macro-F1=0.8873
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0277, train acc=0.9950, val acc=0.9843, train macro-F1=0.9773, val macro-F1=0.9270
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0190, train acc=0.9962, val acc=0.9865, train macro-F1=0.9826, val macro-F1=0.9378
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0220, train acc=0.9943, val acc=0.9835, train macro-F1=0.9741, val macro-F1=0.9251
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0151, train acc=0.9925, val acc=0.9786, train macro-F1=0.9661, val macro-F1=0.8978
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0146, train acc=0.9988, val acc=0.9873, train macro-F1=0.9947, val macro-F1=0.9394
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: possible overfitting for 3 epochs (train eval loss=0.0497, val loss=0.1596)
+Epoch 10: lr=0.001, loss=0.0114, train acc=0.9969, val acc=0.9843, train macro-F1=0.9858, val macro-F1=0.9259
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0136, train acc=0.9967, val acc=0.9840, train macro-F1=0.9849, val macro-F1=0.9245
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0142, train acc=0.9980, val acc=0.9880, train macro-F1=0.9909, val macro-F1=0.9442
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0089, train acc=0.9979, val acc=0.9871, train macro-F1=0.9903, val macro-F1=0.9391
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0131, train acc=0.9979, val acc=0.9880, train macro-F1=0.9903, val macro-F1=0.9453
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0077, train acc=0.9966, val acc=0.9873, train macro-F1=0.9847, val macro-F1=0.9408
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0075, train acc=0.9976, val acc=0.9856, train macro-F1=0.9892, val macro-F1=0.9345
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0090, train acc=0.9999, val acc=0.9873, train macro-F1=0.9993, val macro-F1=0.9390
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0007, train acc=0.9981, val acc=0.9871, train macro-F1=0.9914, val macro-F1=0.9416
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0142, train acc=0.9987, val acc=0.9864, train macro-F1=0.9940, val macro-F1=0.9361
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0053, train acc=0.9993, val acc=0.9828, train macro-F1=0.9966, val macro-F1=0.9132
+train: chunk F1=0.9903, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9453, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E8
+E8: 965.51 s, validation recording macro-F1=0.9442
+[10/27] E9 --model residual
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 88,753
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1719, train acc=0.9888, val acc=0.9719, train macro-F1=0.9479, val macro-F1=0.8672
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0438, train acc=0.9969, val acc=0.9838, train macro-F1=0.9857, val macro-F1=0.9231
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0345, train acc=0.9980, val acc=0.9855, train macro-F1=0.9908, val macro-F1=0.9293
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0223, train acc=0.9985, val acc=0.9862, train macro-F1=0.9930, val macro-F1=0.9332
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0158, train acc=0.9911, val acc=0.9827, train macro-F1=0.9567, val macro-F1=0.9144
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0170, train acc=0.9977, val acc=0.9870, train macro-F1=0.9894, val macro-F1=0.9394
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0095, train acc=0.9998, val acc=0.9865, train macro-F1=0.9991, val macro-F1=0.9341
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 8: possible overfitting for 3 epochs (train eval loss=0.0046, val loss=0.1989)
+Epoch 08: lr=0.001, loss=0.0084, train acc=0.9996, val acc=0.9874, train macro-F1=0.9980, val macro-F1=0.9399
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0225, train acc=0.9984, val acc=0.9852, train macro-F1=0.9924, val macro-F1=0.9286
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0037, train acc=0.9988, val acc=0.9853, train macro-F1=0.9944, val macro-F1=0.9310
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0122, train acc=0.9993, val acc=0.9861, train macro-F1=0.9966, val macro-F1=0.9332
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0112, train acc=0.9997, val acc=0.9871, train macro-F1=0.9987, val macro-F1=0.9382
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0066, train acc=0.9985, val acc=0.9882, train macro-F1=0.9931, val macro-F1=0.9464
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0076, train acc=0.9990, val acc=0.9849, train macro-F1=0.9952, val macro-F1=0.9262
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0053, train acc=0.9999, val acc=0.9865, train macro-F1=0.9996, val macro-F1=0.9343
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0005, val loss=0.3696)
+Epoch 16: lr=0.001, loss=0.0042, train acc=0.9997, val acc=0.9867, train macro-F1=0.9984, val macro-F1=0.9361
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0005, train acc=1.0000, val acc=0.9876, train macro-F1=1.0000, val macro-F1=0.9395
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0090, train acc=0.9996, val acc=0.9871, train macro-F1=0.9980, val macro-F1=0.9377
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0006, train acc=1.0000, val acc=0.9879, train macro-F1=0.9998, val macro-F1=0.9415
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0022, train acc=0.9963, val acc=0.9797, train macro-F1=0.9830, val macro-F1=0.9004
+train: chunk F1=0.9931, recording F1=0.9282, recording accuracy=0.9987
+val: chunk F1=0.9464, recording F1=0.8628, recording accuracy=0.9969
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E9
+E9: 1001.59 s, validation recording macro-F1=0.8628
+[11/27] E10 --model improved --optimizer sgd
+Optimizer: sgd {'lr': 0.001, 'weight_decay': 0.0, 'momentum': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.9208, train acc=0.9307, val acc=0.9315, train macro-F1=0.6853, val macro-F1=0.6773
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.7628, train acc=0.9314, val acc=0.9321, train macro-F1=0.7028, val macro-F1=0.6968
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.6502, train acc=0.9329, val acc=0.9324, train macro-F1=0.7309, val macro-F1=0.7191
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.5495, train acc=0.9410, val acc=0.9397, train macro-F1=0.7576, val macro-F1=0.7426
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.4748, train acc=0.9463, val acc=0.9423, train macro-F1=0.7800, val macro-F1=0.7548
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.4078, train acc=0.9512, val acc=0.9432, train macro-F1=0.8100, val macro-F1=0.7664
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.3428, train acc=0.9619, val acc=0.9535, train macro-F1=0.8365, val macro-F1=0.7839
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.2976, train acc=0.9644, val acc=0.9559, train macro-F1=0.8552, val macro-F1=0.8041
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.2565, train acc=0.9726, val acc=0.9619, train macro-F1=0.8819, val macro-F1=0.8178
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.2356, train acc=0.9693, val acc=0.9589, train macro-F1=0.8751, val macro-F1=0.8212
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.2093, train acc=0.9703, val acc=0.9583, train macro-F1=0.8773, val macro-F1=0.8190
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.1924, train acc=0.9810, val acc=0.9674, train macro-F1=0.9155, val macro-F1=0.8441
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.1786, train acc=0.9802, val acc=0.9678, train macro-F1=0.9138, val macro-F1=0.8506
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.1667, train acc=0.9834, val acc=0.9699, train macro-F1=0.9256, val macro-F1=0.8564
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.1535, train acc=0.9833, val acc=0.9705, train macro-F1=0.9266, val macro-F1=0.8621
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.1439, train acc=0.9847, val acc=0.9705, train macro-F1=0.9312, val macro-F1=0.8607
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.1383, train acc=0.9862, val acc=0.9729, train macro-F1=0.9376, val macro-F1=0.8704
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.1325, train acc=0.9864, val acc=0.9737, train macro-F1=0.9380, val macro-F1=0.8722
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.1245, train acc=0.9850, val acc=0.9732, train macro-F1=0.9349, val macro-F1=0.8753
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.1206, train acc=0.9880, val acc=0.9755, train macro-F1=0.9468, val macro-F1=0.8842
+train: chunk F1=0.9468, recording F1=0.8132, recording accuracy=0.9957
+val: chunk F1=0.8842, recording F1=0.8064, recording accuracy=0.9948
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E10
+E10: 917.41 s, validation recording macro-F1=0.8064
+[12/27] E11 --model improved --optimizer sgd --momentum 0.9
+Optimizer: sgd {'lr': 0.001, 'weight_decay': 0.0, 'momentum': 0.9}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.5446, train acc=0.9661, val acc=0.9550, train macro-F1=0.8564, val macro-F1=0.7929
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.1998, train acc=0.9819, val acc=0.9665, train macro-F1=0.9210, val macro-F1=0.8471
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1205, train acc=0.9850, val acc=0.9722, train macro-F1=0.9315, val macro-F1=0.8703
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0908, train acc=0.9861, val acc=0.9767, train macro-F1=0.9364, val macro-F1=0.8876
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0763, train acc=0.9938, val acc=0.9810, train macro-F1=0.9718, val macro-F1=0.9081
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0611, train acc=0.9851, val acc=0.9737, train macro-F1=0.9324, val macro-F1=0.8775
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0548, train acc=0.9856, val acc=0.9738, train macro-F1=0.9360, val macro-F1=0.8772
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0485, train acc=0.9936, val acc=0.9832, train macro-F1=0.9715, val macro-F1=0.9228
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0418, train acc=0.9963, val acc=0.9841, train macro-F1=0.9828, val macro-F1=0.9242
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0373, train acc=0.9938, val acc=0.9816, train macro-F1=0.9721, val macro-F1=0.9154
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0373, train acc=0.9950, val acc=0.9846, train macro-F1=0.9775, val macro-F1=0.9296
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0316, train acc=0.9958, val acc=0.9840, train macro-F1=0.9809, val macro-F1=0.9234
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0318, train acc=0.9967, val acc=0.9861, train macro-F1=0.9851, val macro-F1=0.9368
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0253, train acc=0.9951, val acc=0.9835, train macro-F1=0.9774, val macro-F1=0.9223
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0219, train acc=0.9912, val acc=0.9813, train macro-F1=0.9612, val macro-F1=0.9142
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0216, train acc=0.9953, val acc=0.9859, train macro-F1=0.9788, val macro-F1=0.9357
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0248, train acc=0.9974, val acc=0.9873, train macro-F1=0.9881, val macro-F1=0.9411
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0221, train acc=0.9980, val acc=0.9850, train macro-F1=0.9909, val macro-F1=0.9285
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0179, train acc=0.9956, val acc=0.9865, train macro-F1=0.9800, val macro-F1=0.9381
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0164, train acc=0.9950, val acc=0.9858, train macro-F1=0.9777, val macro-F1=0.9348
+train: chunk F1=0.9881, recording F1=0.9614, recording accuracy=0.9993
+val: chunk F1=0.9411, recording F1=0.8995, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E11
+E11: 919.94 s, validation recording macro-F1=0.8995
+[13/27] E12 --model improved --optimizer adam --weight-decay 0.01
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.01}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.2066, train acc=0.9790, val acc=0.9695, train macro-F1=0.8996, val macro-F1=0.8514
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0859, train acc=0.9928, val acc=0.9831, train macro-F1=0.9674, val macro-F1=0.9211
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0747, train acc=0.9924, val acc=0.9816, train macro-F1=0.9663, val macro-F1=0.9151
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0676, train acc=0.9895, val acc=0.9794, train macro-F1=0.9525, val macro-F1=0.9023
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0650, train acc=0.9940, val acc=0.9834, train macro-F1=0.9730, val macro-F1=0.9215
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0648, train acc=0.9947, val acc=0.9824, train macro-F1=0.9754, val macro-F1=0.9143
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0567, train acc=0.9957, val acc=0.9821, train macro-F1=0.9802, val macro-F1=0.9128
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0602, train acc=0.9950, val acc=0.9840, train macro-F1=0.9776, val macro-F1=0.9258
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0483, train acc=0.9946, val acc=0.9837, train macro-F1=0.9756, val macro-F1=0.9244
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0585, train acc=0.9922, val acc=0.9801, train macro-F1=0.9631, val macro-F1=0.9023
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0496, train acc=0.9975, val acc=0.9850, train macro-F1=0.9884, val macro-F1=0.9260
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0467, train acc=0.9959, val acc=0.9829, train macro-F1=0.9810, val macro-F1=0.9163
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0479, train acc=0.9936, val acc=0.9804, train macro-F1=0.9704, val macro-F1=0.9057
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0434, train acc=0.9945, val acc=0.9816, train macro-F1=0.9754, val macro-F1=0.9166
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0445, train acc=0.9971, val acc=0.9840, train macro-F1=0.9866, val macro-F1=0.9224
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0428, train acc=0.9965, val acc=0.9852, train macro-F1=0.9842, val macro-F1=0.9284
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0383, train acc=0.9972, val acc=0.9846, train macro-F1=0.9872, val macro-F1=0.9255
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0442, train acc=0.9962, val acc=0.9831, train macro-F1=0.9826, val macro-F1=0.9191
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0411, train acc=0.9975, val acc=0.9841, train macro-F1=0.9881, val macro-F1=0.9218
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0394, train acc=0.9974, val acc=0.9850, train macro-F1=0.9880, val macro-F1=0.9274
+train: chunk F1=0.9842, recording F1=0.9614, recording accuracy=0.9993
+val: chunk F1=0.9284, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E12
+E12: 922.89 s, validation recording macro-F1=0.9442
+[14/27] E13 --model improved --optimizer adamw --weight-decay 0.01
+Optimizer: adamw {'lr': 0.001, 'weight_decay': 0.01}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1912, train acc=0.9831, val acc=0.9705, train macro-F1=0.9206, val macro-F1=0.8621
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0621, train acc=0.9939, val acc=0.9864, train macro-F1=0.9726, val macro-F1=0.9374
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0452, train acc=0.9910, val acc=0.9825, train macro-F1=0.9584, val macro-F1=0.9168
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0401, train acc=0.9941, val acc=0.9818, train macro-F1=0.9728, val macro-F1=0.9100
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 5: possible overfitting for 3 epochs (train eval loss=0.0099, val loss=0.2439)
+Epoch 05: lr=0.001, loss=0.0273, train acc=0.9960, val acc=0.9858, train macro-F1=0.9817, val macro-F1=0.9325
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0229, train acc=0.9940, val acc=0.9846, train macro-F1=0.9732, val macro-F1=0.9296
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0246, train acc=0.9954, val acc=0.9856, train macro-F1=0.9792, val macro-F1=0.9325
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0231, train acc=0.9975, val acc=0.9852, train macro-F1=0.9887, val macro-F1=0.9287
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0207, train acc=0.9964, val acc=0.9874, train macro-F1=0.9837, val macro-F1=0.9428
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0193, train acc=0.9960, val acc=0.9876, train macro-F1=0.9817, val macro-F1=0.9427
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0146, train acc=0.9968, val acc=0.9861, train macro-F1=0.9853, val macro-F1=0.9366
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: possible overfitting for 3 epochs (train eval loss=0.0027, val loss=0.2890)
+Epoch 12: lr=0.001, loss=0.0096, train acc=0.9980, val acc=0.9868, train macro-F1=0.9907, val macro-F1=0.9375
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0154, train acc=0.9983, val acc=0.9877, train macro-F1=0.9922, val macro-F1=0.9431
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0101, train acc=0.9983, val acc=0.9876, train macro-F1=0.9922, val macro-F1=0.9433
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0058, train acc=0.9968, val acc=0.9876, train macro-F1=0.9855, val macro-F1=0.9426
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0133, train acc=0.9989, val acc=0.9871, train macro-F1=0.9951, val macro-F1=0.9396
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0138, train acc=0.9992, val acc=0.9858, train macro-F1=0.9964, val macro-F1=0.9313
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0088, train acc=0.9991, val acc=0.9865, train macro-F1=0.9958, val macro-F1=0.9368
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0051, train acc=0.9980, val acc=0.9846, train macro-F1=0.9907, val macro-F1=0.9259
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0102, train acc=0.9957, val acc=0.9846, train macro-F1=0.9805, val macro-F1=0.9282
+train: chunk F1=0.9922, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9433, recording F1=0.8995, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E13
+E13: 921.56 s, validation recording macro-F1=0.8995
+[15/27] E14 --model improved --optimizer sgd --momentum 0.9 --lr 0.01
+Optimizer: sgd {'lr': 0.01, 'weight_decay': 0.0, 'momentum': 0.9}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.01, loss=0.2647, train acc=0.9875, val acc=0.9747, train macro-F1=0.9428, val macro-F1=0.8741
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.01, loss=0.0834, train acc=0.9876, val acc=0.9782, train macro-F1=0.9444, val macro-F1=0.9049
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.01, loss=0.0486, train acc=0.9945, val acc=0.9837, train macro-F1=0.9747, val macro-F1=0.9229
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.01, loss=0.0436, train acc=0.9895, val acc=0.9800, train macro-F1=0.9535, val macro-F1=0.9070
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.01, loss=0.0272, train acc=0.9943, val acc=0.9840, train macro-F1=0.9746, val macro-F1=0.9253
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0079, val loss=0.2507)
+Epoch 06: lr=0.01, loss=0.0201, train acc=0.9936, val acc=0.9844, train macro-F1=0.9714, val macro-F1=0.9290
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.01, loss=0.0208, train acc=0.9962, val acc=0.9873, train macro-F1=0.9826, val macro-F1=0.9419
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.01, loss=0.0274, train acc=0.9958, val acc=0.9862, train macro-F1=0.9811, val macro-F1=0.9368
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.01, loss=0.0203, train acc=0.9975, val acc=0.9870, train macro-F1=0.9883, val macro-F1=0.9400
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.01, loss=0.0141, train acc=0.9952, val acc=0.9868, train macro-F1=0.9786, val macro-F1=0.9416
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: possible overfitting for 3 epochs (train eval loss=0.0027, val loss=0.2496)
+Epoch 11: lr=0.01, loss=0.0099, train acc=0.9982, val acc=0.9882, train macro-F1=0.9916, val macro-F1=0.9448
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.01, loss=0.0088, train acc=0.9975, val acc=0.9876, train macro-F1=0.9885, val macro-F1=0.9425
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.01, loss=0.0073, train acc=0.9981, val acc=0.9867, train macro-F1=0.9911, val macro-F1=0.9386
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.01, loss=0.0057, train acc=0.9976, val acc=0.9864, train macro-F1=0.9892, val macro-F1=0.9372
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.01, loss=0.0052, train acc=0.9964, val acc=0.9847, train macro-F1=0.9838, val macro-F1=0.9297
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.01, loss=0.0119, train acc=0.9989, val acc=0.9877, train macro-F1=0.9951, val macro-F1=0.9422
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.01, loss=0.0052, train acc=0.9984, val acc=0.9861, train macro-F1=0.9927, val macro-F1=0.9358
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.01, loss=0.0062, train acc=0.9970, val acc=0.9847, train macro-F1=0.9864, val macro-F1=0.9283
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.01, loss=0.0079, train acc=0.9976, val acc=0.9867, train macro-F1=0.9892, val macro-F1=0.9389
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.01, loss=0.0056, train acc=0.9973, val acc=0.9876, train macro-F1=0.9877, val macro-F1=0.9441
+train: chunk F1=0.9916, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9448, recording F1=0.8995, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E14
+E14: 920.82 s, validation recording macro-F1=0.8995
+[16/27] E15 --model improved --scheduler plateau
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1903, train acc=0.9797, val acc=0.9674, train macro-F1=0.9081, val macro-F1=0.8547
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0613, train acc=0.9882, val acc=0.9821, train macro-F1=0.9480, val macro-F1=0.9215
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0442, train acc=0.9901, val acc=0.9829, train macro-F1=0.9560, val macro-F1=0.9222
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0362, train acc=0.9919, val acc=0.9818, train macro-F1=0.9639, val macro-F1=0.9136
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0243, train acc=0.9971, val acc=0.9873, train macro-F1=0.9866, val macro-F1=0.9405
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0241, train acc=0.9967, val acc=0.9841, train macro-F1=0.9848, val macro-F1=0.9230
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0250, train acc=0.9974, val acc=0.9870, train macro-F1=0.9879, val macro-F1=0.9382
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0236, train acc=0.9970, val acc=0.9843, train macro-F1=0.9861, val macro-F1=0.9232
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.0005, loss=0.0072, train acc=0.9976, val acc=0.9864, train macro-F1=0.9892, val macro-F1=0.9356
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.0005, loss=0.0072, train acc=0.9928, val acc=0.9828, train macro-F1=0.9681, val macro-F1=0.9252
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.0005, loss=0.0073, train acc=0.9979, val acc=0.9882, train macro-F1=0.9903, val macro-F1=0.9456
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.0005, loss=0.0048, train acc=0.9968, val acc=0.9856, train macro-F1=0.9855, val macro-F1=0.9340
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.0005, loss=0.0083, train acc=0.9974, val acc=0.9918, train macro-F1=0.9881, val macro-F1=0.9637
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.0005, loss=0.0035, train acc=0.9988, val acc=0.9874, train macro-F1=0.9944, val macro-F1=0.9417
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.0005, loss=0.0055, train acc=0.9958, val acc=0.9852, train macro-F1=0.9811, val macro-F1=0.9317
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0011, val loss=0.2676)
+Epoch 16: lr=0.0005, loss=0.0067, train acc=0.9990, val acc=0.9865, train macro-F1=0.9955, val macro-F1=0.9368
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.00025, loss=0.0011, train acc=0.9977, val acc=0.9870, train macro-F1=0.9894, val macro-F1=0.9401
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.00025, loss=0.0013, train acc=0.9957, val acc=0.9819, train macro-F1=0.9805, val macro-F1=0.9185
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.00025, loss=0.0043, train acc=0.9998, val acc=0.9865, train macro-F1=0.9989, val macro-F1=0.9363
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.000125, loss=0.0007, train acc=0.9990, val acc=0.9862, train macro-F1=0.9953, val macro-F1=0.9355
+train: chunk F1=0.9881, recording F1=0.8064, recording accuracy=0.9950
+val: chunk F1=0.9637, recording F1=0.7923, recording accuracy=0.9927
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E15
+E15: 923.05 s, validation recording macro-F1=0.7923
+[17/27] E16 --model improved --scheduler cosine
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1903, train acc=0.9797, val acc=0.9674, train macro-F1=0.9081, val macro-F1=0.8547
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.000993844, loss=0.0629, train acc=0.9933, val acc=0.9838, train macro-F1=0.9694, val macro-F1=0.9247
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.000975528, loss=0.0422, train acc=0.9875, val acc=0.9807, train macro-F1=0.9441, val macro-F1=0.9119
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.000945503, loss=0.0352, train acc=0.9925, val acc=0.9825, train macro-F1=0.9665, val macro-F1=0.9179
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.000904508, loss=0.0267, train acc=0.9958, val acc=0.9862, train macro-F1=0.9811, val macro-F1=0.9355
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.000853553, loss=0.0195, train acc=0.9947, val acc=0.9828, train macro-F1=0.9760, val macro-F1=0.9185
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 7: possible overfitting for 3 epochs (train eval loss=0.0121, val loss=0.1730)
+Epoch 07: lr=0.000793893, loss=0.0176, train acc=0.9972, val acc=0.9861, train macro-F1=0.9870, val macro-F1=0.9341
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.000726995, loss=0.0129, train acc=0.9965, val acc=0.9859, train macro-F1=0.9840, val macro-F1=0.9329
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.000654508, loss=0.0156, train acc=0.9972, val acc=0.9877, train macro-F1=0.9872, val macro-F1=0.9465
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.000578217, loss=0.0095, train acc=0.9976, val acc=0.9873, train macro-F1=0.9892, val macro-F1=0.9412
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.0005, loss=0.0057, train acc=0.9987, val acc=0.9880, train macro-F1=0.9940, val macro-F1=0.9442
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.000421783, loss=0.0048, train acc=0.9981, val acc=0.9897, train macro-F1=0.9911, val macro-F1=0.9535
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.000345492, loss=0.0041, train acc=0.9972, val acc=0.9876, train macro-F1=0.9872, val macro-F1=0.9440
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.000273005, loss=0.0031, train acc=0.9986, val acc=0.9870, train macro-F1=0.9936, val macro-F1=0.9397
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.000206107, loss=0.0012, train acc=0.9981, val acc=0.9870, train macro-F1=0.9911, val macro-F1=0.9397
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0006, val loss=0.2088)
+Epoch 16: lr=0.000146447, loss=0.0010, train acc=0.9977, val acc=0.9870, train macro-F1=0.9896, val macro-F1=0.9411
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=9.54915e-05, loss=0.0005, train acc=0.9983, val acc=0.9876, train macro-F1=0.9922, val macro-F1=0.9430
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=5.44967e-05, loss=0.0007, train acc=0.9975, val acc=0.9880, train macro-F1=0.9885, val macro-F1=0.9458
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=2.44717e-05, loss=0.0007, train acc=0.9980, val acc=0.9874, train macro-F1=0.9909, val macro-F1=0.9427
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=6.15583e-06, loss=0.0006, train acc=0.9975, val acc=0.9874, train macro-F1=0.9888, val macro-F1=0.9431
+train: chunk F1=0.9911, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9535, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E16
+E16: 919.5 s, validation recording macro-F1=0.9442
+[18/27] E17 --model improved --early-stop-patience 6
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1903, train acc=0.9797, val acc=0.9674, train macro-F1=0.9081, val macro-F1=0.8547
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0613, train acc=0.9882, val acc=0.9821, train macro-F1=0.9480, val macro-F1=0.9215
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0442, train acc=0.9901, val acc=0.9829, train macro-F1=0.9560, val macro-F1=0.9222
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0362, train acc=0.9919, val acc=0.9818, train macro-F1=0.9639, val macro-F1=0.9136
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0243, train acc=0.9971, val acc=0.9873, train macro-F1=0.9866, val macro-F1=0.9405
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0241, train acc=0.9967, val acc=0.9841, train macro-F1=0.9848, val macro-F1=0.9230
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0250, train acc=0.9974, val acc=0.9870, train macro-F1=0.9879, val macro-F1=0.9382
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0236, train acc=0.9970, val acc=0.9843, train macro-F1=0.9861, val macro-F1=0.9232
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0188, train acc=0.9975, val acc=0.9901, train macro-F1=0.9887, val macro-F1=0.9550
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0145, train acc=0.9983, val acc=0.9859, train macro-F1=0.9922, val macro-F1=0.9329
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0135, train acc=0.9989, val acc=0.9895, train macro-F1=0.9951, val macro-F1=0.9521
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: possible overfitting for 3 epochs (train eval loss=0.0057, val loss=0.2269)
+Epoch 12: lr=0.001, loss=0.0117, train acc=0.9989, val acc=0.9861, train macro-F1=0.9951, val macro-F1=0.9324
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0099, train acc=0.9936, val acc=0.9779, train macro-F1=0.9710, val macro-F1=0.8993
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0143, train acc=0.9957, val acc=0.9877, train macro-F1=0.9804, val macro-F1=0.9460
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0093, train acc=0.9977, val acc=0.9882, train macro-F1=0.9894, val macro-F1=0.9454
+Early stop at epoch 15. Best validation macro-F1: 0.9550 at epoch 9.
+train: chunk F1=0.9887, recording F1=0.8521, recording accuracy=0.9967
+val: chunk F1=0.9550, recording F1=0.7989, recording accuracy=0.9958
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E17
+E17: 700.49 s, validation recording macro-F1=0.7989
+[19/27] E18 --model improved --scheduler plateau --early-stop-patience 6
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1903, train acc=0.9797, val acc=0.9674, train macro-F1=0.9081, val macro-F1=0.8547
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0613, train acc=0.9882, val acc=0.9821, train macro-F1=0.9480, val macro-F1=0.9215
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0442, train acc=0.9901, val acc=0.9829, train macro-F1=0.9560, val macro-F1=0.9222
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0362, train acc=0.9919, val acc=0.9818, train macro-F1=0.9639, val macro-F1=0.9136
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0243, train acc=0.9971, val acc=0.9873, train macro-F1=0.9866, val macro-F1=0.9405
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0241, train acc=0.9967, val acc=0.9841, train macro-F1=0.9848, val macro-F1=0.9230
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0250, train acc=0.9974, val acc=0.9870, train macro-F1=0.9879, val macro-F1=0.9382
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0236, train acc=0.9970, val acc=0.9843, train macro-F1=0.9861, val macro-F1=0.9232
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.0005, loss=0.0072, train acc=0.9976, val acc=0.9864, train macro-F1=0.9892, val macro-F1=0.9356
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.0005, loss=0.0072, train acc=0.9928, val acc=0.9828, train macro-F1=0.9681, val macro-F1=0.9252
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.0005, loss=0.0073, train acc=0.9979, val acc=0.9882, train macro-F1=0.9903, val macro-F1=0.9456
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.0005, loss=0.0048, train acc=0.9968, val acc=0.9856, train macro-F1=0.9855, val macro-F1=0.9340
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.0005, loss=0.0083, train acc=0.9974, val acc=0.9918, train macro-F1=0.9881, val macro-F1=0.9637
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.0005, loss=0.0035, train acc=0.9988, val acc=0.9874, train macro-F1=0.9944, val macro-F1=0.9417
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.0005, loss=0.0055, train acc=0.9958, val acc=0.9852, train macro-F1=0.9811, val macro-F1=0.9317
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0011, val loss=0.2676)
+Epoch 16: lr=0.0005, loss=0.0067, train acc=0.9990, val acc=0.9865, train macro-F1=0.9955, val macro-F1=0.9368
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.00025, loss=0.0011, train acc=0.9977, val acc=0.9870, train macro-F1=0.9894, val macro-F1=0.9401
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.00025, loss=0.0013, train acc=0.9957, val acc=0.9819, train macro-F1=0.9805, val macro-F1=0.9185
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.00025, loss=0.0043, train acc=0.9998, val acc=0.9865, train macro-F1=0.9989, val macro-F1=0.9363
+Early stop at epoch 19. Best validation macro-F1: 0.9637 at epoch 13.
+train: chunk F1=0.9881, recording F1=0.8064, recording accuracy=0.9950
+val: chunk F1=0.9637, recording F1=0.7923, recording accuracy=0.9927
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E18
+E18: 879.64 s, validation recording macro-F1=0.7923
+[20/27] E19 --model improved --activation relu --init xavier
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1882, train acc=0.9867, val acc=0.9753, train macro-F1=0.9381, val macro-F1=0.8815
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0526, train acc=0.9955, val acc=0.9852, train macro-F1=0.9797, val macro-F1=0.9302
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0410, train acc=0.9904, val acc=0.9806, train macro-F1=0.9570, val macro-F1=0.9098
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0299, train acc=0.9950, val acc=0.9831, train macro-F1=0.9777, val macro-F1=0.9203
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0205, train acc=0.9955, val acc=0.9832, train macro-F1=0.9792, val macro-F1=0.9189
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0226, train acc=0.9954, val acc=0.9834, train macro-F1=0.9792, val macro-F1=0.9199
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0215, train acc=0.9918, val acc=0.9847, train macro-F1=0.9640, val macro-F1=0.9317
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0178, train acc=0.9953, val acc=0.9829, train macro-F1=0.9787, val macro-F1=0.9197
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0140, train acc=0.9961, val acc=0.9847, train macro-F1=0.9821, val macro-F1=0.9297
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0101, train acc=0.9974, val acc=0.9852, train macro-F1=0.9881, val macro-F1=0.9320
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0177, train acc=0.9961, val acc=0.9855, train macro-F1=0.9823, val macro-F1=0.9329
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0130, train acc=0.9987, val acc=0.9859, train macro-F1=0.9940, val macro-F1=0.9321
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0129, train acc=0.9968, val acc=0.9843, train macro-F1=0.9849, val macro-F1=0.9270
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0087, train acc=0.9995, val acc=0.9868, train macro-F1=0.9978, val macro-F1=0.9369
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0074, train acc=0.9986, val acc=0.9847, train macro-F1=0.9936, val macro-F1=0.9259
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: possible overfitting for 3 epochs (train eval loss=0.0063, val loss=0.1962)
+Epoch 16: lr=0.001, loss=0.0094, train acc=0.9975, val acc=0.9849, train macro-F1=0.9885, val macro-F1=0.9315
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0053, train acc=0.9964, val acc=0.9843, train macro-F1=0.9836, val macro-F1=0.9259
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0057, train acc=0.9976, val acc=0.9834, train macro-F1=0.9890, val macro-F1=0.9211
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0044, train acc=0.9975, val acc=0.9849, train macro-F1=0.9888, val macro-F1=0.9302
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0096, train acc=0.9983, val acc=0.9868, train macro-F1=0.9920, val macro-F1=0.9388
+train: chunk F1=0.9920, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9388, recording F1=0.8995, recording accuracy=0.9979
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E19
+E19: 918.93 s, validation recording macro-F1=0.8995
+[21/27] E20 --model improved --activation relu --init he
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.2120, train acc=0.9876, val acc=0.9759, train macro-F1=0.9435, val macro-F1=0.8892
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0594, train acc=0.9949, val acc=0.9837, train macro-F1=0.9767, val macro-F1=0.9233
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0413, train acc=0.9943, val acc=0.9841, train macro-F1=0.9743, val macro-F1=0.9268
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0296, train acc=0.9973, val acc=0.9850, train macro-F1=0.9875, val macro-F1=0.9276
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0234, train acc=0.9944, val acc=0.9837, train macro-F1=0.9748, val macro-F1=0.9255
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0083, val loss=0.1921)
+Epoch 06: lr=0.001, loss=0.0230, train acc=0.9975, val acc=0.9861, train macro-F1=0.9888, val macro-F1=0.9346
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0190, train acc=0.9962, val acc=0.9868, train macro-F1=0.9828, val macro-F1=0.9411
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0138, train acc=0.9957, val acc=0.9825, train macro-F1=0.9804, val macro-F1=0.9179
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0184, train acc=0.9959, val acc=0.9858, train macro-F1=0.9815, val macro-F1=0.9343
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0155, train acc=0.9989, val acc=0.9861, train macro-F1=0.9949, val macro-F1=0.9341
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0100, train acc=0.9926, val acc=0.9821, train macro-F1=0.9672, val macro-F1=0.9177
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0114, train acc=0.9957, val acc=0.9861, train macro-F1=0.9804, val macro-F1=0.9385
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0086, train acc=0.9962, val acc=0.9832, train macro-F1=0.9825, val macro-F1=0.9271
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0135, train acc=0.9994, val acc=0.9859, train macro-F1=0.9971, val macro-F1=0.9328
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: possible overfitting for 3 epochs (train eval loss=0.0046, val loss=0.3700)
+Epoch 15: lr=0.001, loss=0.0085, train acc=0.9959, val acc=0.9850, train macro-F1=0.9813, val macro-F1=0.9297
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0029, train acc=0.9985, val acc=0.9858, train macro-F1=0.9931, val macro-F1=0.9337
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0090, train acc=0.9987, val acc=0.9861, train macro-F1=0.9940, val macro-F1=0.9341
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0134, train acc=0.9955, val acc=0.9827, train macro-F1=0.9785, val macro-F1=0.9162
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0029, train acc=0.9991, val acc=0.9885, train macro-F1=0.9958, val macro-F1=0.9462
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0066, train acc=0.9997, val acc=0.9882, train macro-F1=0.9987, val macro-F1=0.9437
+train: chunk F1=0.9958, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9462, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E20
+E20: 919.7 s, validation recording macro-F1=0.9442
+[22/27] E21 --model improved --activation leaky_relu --init default
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1923, train acc=0.9912, val acc=0.9779, train macro-F1=0.9597, val macro-F1=0.8941
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0603, train acc=0.9926, val acc=0.9834, train macro-F1=0.9662, val macro-F1=0.9217
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0467, train acc=0.9865, val acc=0.9792, train macro-F1=0.9376, val macro-F1=0.9010
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0390, train acc=0.9910, val acc=0.9809, train macro-F1=0.9594, val macro-F1=0.9096
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0263, train acc=0.9936, val acc=0.9844, train macro-F1=0.9714, val macro-F1=0.9283
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0235, train acc=0.9965, val acc=0.9855, train macro-F1=0.9842, val macro-F1=0.9304
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 7: possible overfitting for 3 epochs (train eval loss=0.0123, val loss=0.1686)
+Epoch 07: lr=0.001, loss=0.0138, train acc=0.9975, val acc=0.9862, train macro-F1=0.9885, val macro-F1=0.9350
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0266, train acc=0.9950, val acc=0.9843, train macro-F1=0.9775, val macro-F1=0.9248
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0145, train acc=0.9979, val acc=0.9882, train macro-F1=0.9905, val macro-F1=0.9460
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0188, train acc=0.9945, val acc=0.9813, train macro-F1=0.9746, val macro-F1=0.9120
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0133, train acc=0.9986, val acc=0.9864, train macro-F1=0.9936, val macro-F1=0.9358
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0147, train acc=0.9944, val acc=0.9865, train macro-F1=0.9748, val macro-F1=0.9399
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: possible overfitting for 3 epochs (train eval loss=0.0093, val loss=0.1526)
+Epoch 13: lr=0.001, loss=0.0148, train acc=0.9977, val acc=0.9850, train macro-F1=0.9896, val macro-F1=0.9302
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0061, train acc=0.9991, val acc=0.9883, train macro-F1=0.9960, val macro-F1=0.9461
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0118, train acc=0.9963, val acc=0.9862, train macro-F1=0.9832, val macro-F1=0.9371
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0110, train acc=0.9992, val acc=0.9870, train macro-F1=0.9964, val macro-F1=0.9383
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0075, train acc=0.9994, val acc=0.9882, train macro-F1=0.9971, val macro-F1=0.9447
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0101, train acc=0.9978, val acc=0.9816, train macro-F1=0.9900, val macro-F1=0.9158
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0081, train acc=0.9994, val acc=0.9865, train macro-F1=0.9973, val macro-F1=0.9356
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0081, train acc=0.9971, val acc=0.9870, train macro-F1=0.9868, val macro-F1=0.9397
+train: chunk F1=0.9960, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9461, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E21
+E21: 922.05 s, validation recording macro-F1=0.9442
+[23/27] E22 --model improved --activation leaky_relu --init xavier
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.1877, train acc=0.9902, val acc=0.9776, train macro-F1=0.9557, val macro-F1=0.8959
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0551, train acc=0.9958, val acc=0.9853, train macro-F1=0.9807, val macro-F1=0.9313
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0393, train acc=0.9933, val acc=0.9821, train macro-F1=0.9696, val macro-F1=0.9179
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0321, train acc=0.9962, val acc=0.9837, train macro-F1=0.9823, val macro-F1=0.9197
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0197, train acc=0.9980, val acc=0.9855, train macro-F1=0.9909, val macro-F1=0.9293
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0191, val loss=0.1753)
+Epoch 06: lr=0.001, loss=0.0251, train acc=0.9951, val acc=0.9841, train macro-F1=0.9779, val macro-F1=0.9264
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0180, train acc=0.9965, val acc=0.9880, train macro-F1=0.9843, val macro-F1=0.9455
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0183, train acc=0.9937, val acc=0.9828, train macro-F1=0.9720, val macro-F1=0.9205
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0139, train acc=0.9964, val acc=0.9847, train macro-F1=0.9838, val macro-F1=0.9280
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0200, train acc=0.9931, val acc=0.9819, train macro-F1=0.9691, val macro-F1=0.9193
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0103, train acc=0.9967, val acc=0.9828, train macro-F1=0.9848, val macro-F1=0.9176
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0120, train acc=0.9980, val acc=0.9840, train macro-F1=0.9905, val macro-F1=0.9220
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0144, train acc=0.9943, val acc=0.9829, train macro-F1=0.9741, val macro-F1=0.9226
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0091, train acc=0.9989, val acc=0.9852, train macro-F1=0.9948, val macro-F1=0.9295
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0075, train acc=0.9994, val acc=0.9856, train macro-F1=0.9973, val macro-F1=0.9301
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0166, train acc=0.9993, val acc=0.9849, train macro-F1=0.9969, val macro-F1=0.9267
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: possible overfitting for 3 epochs (train eval loss=0.0054, val loss=0.5011)
+Epoch 17: lr=0.001, loss=0.0082, train acc=0.9961, val acc=0.9829, train macro-F1=0.9823, val macro-F1=0.9211
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0146, train acc=0.9987, val acc=0.9849, train macro-F1=0.9940, val macro-F1=0.9277
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0017, train acc=0.9994, val acc=0.9864, train macro-F1=0.9973, val macro-F1=0.9360
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0070, train acc=0.9988, val acc=0.9844, train macro-F1=0.9942, val macro-F1=0.9256
+train: chunk F1=0.9843, recording F1=0.9614, recording accuracy=0.9993
+val: chunk F1=0.9455, recording F1=0.8323, recording accuracy=0.9958
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E22
+E22: 920.12 s, validation recording macro-F1=0.8323
+[24/27] E23 --model improved --activation leaky_relu --init he
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.2116, train acc=0.9863, val acc=0.9750, train macro-F1=0.9374, val macro-F1=0.8854
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.0584, train acc=0.9954, val acc=0.9844, train macro-F1=0.9791, val macro-F1=0.9264
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.0403, train acc=0.9948, val acc=0.9858, train macro-F1=0.9765, val macro-F1=0.9345
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.0318, train acc=0.9928, val acc=0.9838, train macro-F1=0.9679, val macro-F1=0.9241
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0225, train acc=0.9955, val acc=0.9850, train macro-F1=0.9795, val macro-F1=0.9294
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 6: possible overfitting for 3 epochs (train eval loss=0.0072, val loss=0.2581)
+Epoch 06: lr=0.001, loss=0.0211, train acc=0.9984, val acc=0.9858, train macro-F1=0.9924, val macro-F1=0.9302
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0185, train acc=0.9982, val acc=0.9865, train macro-F1=0.9916, val macro-F1=0.9369
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0165, train acc=0.9975, val acc=0.9841, train macro-F1=0.9882, val macro-F1=0.9232
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0163, train acc=0.9977, val acc=0.9855, train macro-F1=0.9896, val macro-F1=0.9326
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0161, train acc=0.9983, val acc=0.9871, train macro-F1=0.9920, val macro-F1=0.9403
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0104, train acc=0.9971, val acc=0.9831, train macro-F1=0.9867, val macro-F1=0.9172
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0141, train acc=0.9976, val acc=0.9850, train macro-F1=0.9892, val macro-F1=0.9297
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0105, train acc=0.9966, val acc=0.9856, train macro-F1=0.9847, val macro-F1=0.9365
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: possible overfitting for 3 epochs (train eval loss=0.0023, val loss=0.2046)
+Epoch 14: lr=0.001, loss=0.0079, train acc=0.9988, val acc=0.9873, train macro-F1=0.9944, val macro-F1=0.9403
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0068, train acc=0.9992, val acc=0.9867, train macro-F1=0.9964, val macro-F1=0.9359
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0116, train acc=0.9984, val acc=0.9859, train macro-F1=0.9925, val macro-F1=0.9344
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0044, train acc=0.9989, val acc=0.9847, train macro-F1=0.9950, val macro-F1=0.9253
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0140, train acc=0.9971, val acc=0.9852, train macro-F1=0.9866, val macro-F1=0.9315
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0028, train acc=0.9995, val acc=0.9882, train macro-F1=0.9975, val macro-F1=0.9444
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0029, train acc=0.9990, val acc=0.9861, train macro-F1=0.9955, val macro-F1=0.9339
+train: chunk F1=0.9975, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9444, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E23
+E23: 922.62 s, validation recording macro-F1=0.9442
+[25/27] E24 --model improved --activation sigmoid --init default
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.4593, train acc=0.9731, val acc=0.9637, train macro-F1=0.8671, val macro-F1=0.8151
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.2011, train acc=0.9835, val acc=0.9713, train macro-F1=0.9224, val macro-F1=0.8580
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1598, train acc=0.9833, val acc=0.9734, train macro-F1=0.9280, val macro-F1=0.8808
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.1179, train acc=0.9886, val acc=0.9768, train macro-F1=0.9499, val macro-F1=0.8968
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0962, train acc=0.9903, val acc=0.9791, train macro-F1=0.9568, val macro-F1=0.9042
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0822, train acc=0.9936, val acc=0.9815, train macro-F1=0.9710, val macro-F1=0.9131
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0702, train acc=0.9911, val acc=0.9819, train macro-F1=0.9598, val macro-F1=0.9179
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0612, train acc=0.9858, val acc=0.9755, train macro-F1=0.9382, val macro-F1=0.8889
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0521, train acc=0.9915, val acc=0.9786, train macro-F1=0.9614, val macro-F1=0.8984
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0551, train acc=0.9921, val acc=0.9825, train macro-F1=0.9648, val macro-F1=0.9227
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0470, train acc=0.9963, val acc=0.9871, train macro-F1=0.9829, val macro-F1=0.9403
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0435, train acc=0.9929, val acc=0.9824, train macro-F1=0.9683, val macro-F1=0.9183
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0419, train acc=0.9851, val acc=0.9732, train macro-F1=0.9375, val macro-F1=0.8937
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0354, train acc=0.9910, val acc=0.9776, train macro-F1=0.9597, val macro-F1=0.8964
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0389, train acc=0.9969, val acc=0.9853, train macro-F1=0.9859, val macro-F1=0.9313
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0311, train acc=0.9967, val acc=0.9865, train macro-F1=0.9851, val macro-F1=0.9390
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0280, train acc=0.9927, val acc=0.9789, train macro-F1=0.9665, val macro-F1=0.9010
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0254, train acc=0.9957, val acc=0.9834, train macro-F1=0.9801, val macro-F1=0.9219
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0284, train acc=0.9972, val acc=0.9831, train macro-F1=0.9872, val macro-F1=0.9203
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0263, train acc=0.9960, val acc=0.9837, train macro-F1=0.9819, val macro-F1=0.9231
+train: chunk F1=0.9829, recording F1=0.8865, recording accuracy=0.9977
+val: chunk F1=0.9403, recording F1=0.8323, recording accuracy=0.9958
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E24
+E24: 1022.81 s, validation recording macro-F1=0.8323
+[26/27] E25 --model improved --activation sigmoid --init xavier
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.4687, train acc=0.9733, val acc=0.9611, train macro-F1=0.8836, val macro-F1=0.8230
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.1968, train acc=0.9841, val acc=0.9702, train macro-F1=0.9278, val macro-F1=0.8593
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1429, train acc=0.9883, val acc=0.9783, train macro-F1=0.9470, val macro-F1=0.9007
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.1053, train acc=0.9903, val acc=0.9791, train macro-F1=0.9536, val macro-F1=0.8972
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0832, train acc=0.9929, val acc=0.9812, train macro-F1=0.9669, val macro-F1=0.9101
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0715, train acc=0.9929, val acc=0.9812, train macro-F1=0.9684, val macro-F1=0.9128
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0578, train acc=0.9921, val acc=0.9803, train macro-F1=0.9645, val macro-F1=0.9101
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0504, train acc=0.9906, val acc=0.9803, train macro-F1=0.9575, val macro-F1=0.9093
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0463, train acc=0.9936, val acc=0.9801, train macro-F1=0.9702, val macro-F1=0.9040
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0504, train acc=0.9958, val acc=0.9838, train macro-F1=0.9805, val macro-F1=0.9229
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0380, train acc=0.9961, val acc=0.9838, train macro-F1=0.9823, val macro-F1=0.9247
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0334, train acc=0.9939, val acc=0.9834, train macro-F1=0.9728, val macro-F1=0.9221
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0286, train acc=0.9961, val acc=0.9829, train macro-F1=0.9818, val macro-F1=0.9185
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0342, train acc=0.9969, val acc=0.9837, train macro-F1=0.9855, val macro-F1=0.9217
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0303, train acc=0.9976, val acc=0.9837, train macro-F1=0.9892, val macro-F1=0.9219
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0252, train acc=0.9960, val acc=0.9843, train macro-F1=0.9816, val macro-F1=0.9252
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0264, train acc=0.9979, val acc=0.9843, train macro-F1=0.9901, val macro-F1=0.9218
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0226, train acc=0.9975, val acc=0.9829, train macro-F1=0.9886, val macro-F1=0.9172
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0222, train acc=0.9969, val acc=0.9816, train macro-F1=0.9856, val macro-F1=0.9094
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0241, train acc=0.9826, val acc=0.9740, train macro-F1=0.9160, val macro-F1=0.8752
+train: chunk F1=0.9816, recording F1=0.9614, recording accuracy=0.9993
+val: chunk F1=0.9252, recording F1=0.8628, recording accuracy=0.9969
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E25
+E25: 921.29 s, validation recording macro-F1=0.8628
+[27/27] E26 --model improved --activation sigmoid --init he
+Optimizer: adam {'lr': 0.001, 'weight_decay': 0.0}
+Device: cuda; parameters: 40,033
+Batches: 409; allowed/not_allowed: 16/48; pos_weight: 3
+Epoch 1/20, batch 50/409
+Epoch 1/20, batch 100/409
+Epoch 1/20, batch 150/409
+Epoch 1/20, batch 200/409
+Epoch 1/20, batch 250/409
+Epoch 1/20, batch 300/409
+Epoch 1/20, batch 350/409
+Epoch 1/20, batch 400/409
+Epoch 01: lr=0.001, loss=0.5019, train acc=0.9695, val acc=0.9593, train macro-F1=0.8716, val macro-F1=0.8221
+Epoch 2/20, batch 50/409
+Epoch 2/20, batch 100/409
+Epoch 2/20, batch 150/409
+Epoch 2/20, batch 200/409
+Epoch 2/20, batch 250/409
+Epoch 2/20, batch 300/409
+Epoch 2/20, batch 350/409
+Epoch 2/20, batch 400/409
+Epoch 02: lr=0.001, loss=0.2071, train acc=0.9814, val acc=0.9699, train macro-F1=0.9153, val macro-F1=0.8586
+Epoch 3/20, batch 50/409
+Epoch 3/20, batch 100/409
+Epoch 3/20, batch 150/409
+Epoch 3/20, batch 200/409
+Epoch 3/20, batch 250/409
+Epoch 3/20, batch 300/409
+Epoch 3/20, batch 350/409
+Epoch 3/20, batch 400/409
+Epoch 03: lr=0.001, loss=0.1476, train acc=0.9880, val acc=0.9776, train macro-F1=0.9450, val macro-F1=0.8951
+Epoch 4/20, batch 50/409
+Epoch 4/20, batch 100/409
+Epoch 4/20, batch 150/409
+Epoch 4/20, batch 200/409
+Epoch 4/20, batch 250/409
+Epoch 4/20, batch 300/409
+Epoch 4/20, batch 350/409
+Epoch 4/20, batch 400/409
+Epoch 04: lr=0.001, loss=0.1028, train acc=0.9917, val acc=0.9798, train macro-F1=0.9619, val macro-F1=0.9066
+Epoch 5/20, batch 50/409
+Epoch 5/20, batch 100/409
+Epoch 5/20, batch 150/409
+Epoch 5/20, batch 200/409
+Epoch 5/20, batch 250/409
+Epoch 5/20, batch 300/409
+Epoch 5/20, batch 350/409
+Epoch 5/20, batch 400/409
+Epoch 05: lr=0.001, loss=0.0822, train acc=0.9945, val acc=0.9837, train macro-F1=0.9748, val macro-F1=0.9231
+Epoch 6/20, batch 50/409
+Epoch 6/20, batch 100/409
+Epoch 6/20, batch 150/409
+Epoch 6/20, batch 200/409
+Epoch 6/20, batch 250/409
+Epoch 6/20, batch 300/409
+Epoch 6/20, batch 350/409
+Epoch 6/20, batch 400/409
+Epoch 06: lr=0.001, loss=0.0618, train acc=0.9943, val acc=0.9824, train macro-F1=0.9737, val macro-F1=0.9156
+Epoch 7/20, batch 50/409
+Epoch 7/20, batch 100/409
+Epoch 7/20, batch 150/409
+Epoch 7/20, batch 200/409
+Epoch 7/20, batch 250/409
+Epoch 7/20, batch 300/409
+Epoch 7/20, batch 350/409
+Epoch 7/20, batch 400/409
+Epoch 07: lr=0.001, loss=0.0569, train acc=0.9913, val acc=0.9807, train macro-F1=0.9599, val macro-F1=0.9097
+Epoch 8/20, batch 50/409
+Epoch 8/20, batch 100/409
+Epoch 8/20, batch 150/409
+Epoch 8/20, batch 200/409
+Epoch 8/20, batch 250/409
+Epoch 8/20, batch 300/409
+Epoch 8/20, batch 350/409
+Epoch 8/20, batch 400/409
+Epoch 08: lr=0.001, loss=0.0460, train acc=0.7049, val acc=0.6895, train macro-F1=0.5459, val macro-F1=0.5397
+Epoch 9/20, batch 50/409
+Epoch 9/20, batch 100/409
+Epoch 9/20, batch 150/409
+Epoch 9/20, batch 200/409
+Epoch 9/20, batch 250/409
+Epoch 9/20, batch 300/409
+Epoch 9/20, batch 350/409
+Epoch 9/20, batch 400/409
+Epoch 09: lr=0.001, loss=0.0443, train acc=0.9954, val acc=0.9825, train macro-F1=0.9793, val macro-F1=0.9191
+Epoch 10/20, batch 50/409
+Epoch 10/20, batch 100/409
+Epoch 10/20, batch 150/409
+Epoch 10/20, batch 200/409
+Epoch 10/20, batch 250/409
+Epoch 10/20, batch 300/409
+Epoch 10/20, batch 350/409
+Epoch 10/20, batch 400/409
+Epoch 10: lr=0.001, loss=0.0358, train acc=0.9960, val acc=0.9843, train macro-F1=0.9812, val macro-F1=0.9224
+Epoch 11/20, batch 50/409
+Epoch 11/20, batch 100/409
+Epoch 11/20, batch 150/409
+Epoch 11/20, batch 200/409
+Epoch 11/20, batch 250/409
+Epoch 11/20, batch 300/409
+Epoch 11/20, batch 350/409
+Epoch 11/20, batch 400/409
+Epoch 11: lr=0.001, loss=0.0376, train acc=0.9943, val acc=0.9825, train macro-F1=0.9739, val macro-F1=0.9171
+Epoch 12/20, batch 50/409
+Epoch 12/20, batch 100/409
+Epoch 12/20, batch 150/409
+Epoch 12/20, batch 200/409
+Epoch 12/20, batch 250/409
+Epoch 12/20, batch 300/409
+Epoch 12/20, batch 350/409
+Epoch 12/20, batch 400/409
+Epoch 12: lr=0.001, loss=0.0319, train acc=0.9899, val acc=0.9800, train macro-F1=0.9551, val macro-F1=0.9083
+Epoch 13/20, batch 50/409
+Epoch 13/20, batch 100/409
+Epoch 13/20, batch 150/409
+Epoch 13/20, batch 200/409
+Epoch 13/20, batch 250/409
+Epoch 13/20, batch 300/409
+Epoch 13/20, batch 350/409
+Epoch 13/20, batch 400/409
+Epoch 13: lr=0.001, loss=0.0278, train acc=0.9434, val acc=0.9403, train macro-F1=0.4854, val macro-F1=0.4846
+Epoch 14/20, batch 50/409
+Epoch 14/20, batch 100/409
+Epoch 14/20, batch 150/409
+Epoch 14/20, batch 200/409
+Epoch 14/20, batch 250/409
+Epoch 14/20, batch 300/409
+Epoch 14/20, batch 350/409
+Epoch 14/20, batch 400/409
+Epoch 14: lr=0.001, loss=0.0317, train acc=0.9121, val acc=0.8889, train macro-F1=0.7545, val macro-F1=0.7212
+Epoch 15/20, batch 50/409
+Epoch 15/20, batch 100/409
+Epoch 15/20, batch 150/409
+Epoch 15/20, batch 200/409
+Epoch 15/20, batch 250/409
+Epoch 15/20, batch 300/409
+Epoch 15/20, batch 350/409
+Epoch 15/20, batch 400/409
+Epoch 15: lr=0.001, loss=0.0224, train acc=0.9970, val acc=0.9828, train macro-F1=0.9860, val macro-F1=0.9150
+Epoch 16/20, batch 50/409
+Epoch 16/20, batch 100/409
+Epoch 16/20, batch 150/409
+Epoch 16/20, batch 200/409
+Epoch 16/20, batch 250/409
+Epoch 16/20, batch 300/409
+Epoch 16/20, batch 350/409
+Epoch 16/20, batch 400/409
+Epoch 16: lr=0.001, loss=0.0281, train acc=0.9968, val acc=0.9835, train macro-F1=0.9853, val macro-F1=0.9231
+Epoch 17/20, batch 50/409
+Epoch 17/20, batch 100/409
+Epoch 17/20, batch 150/409
+Epoch 17/20, batch 200/409
+Epoch 17/20, batch 250/409
+Epoch 17/20, batch 300/409
+Epoch 17/20, batch 350/409
+Epoch 17/20, batch 400/409
+Epoch 17: lr=0.001, loss=0.0189, train acc=0.9971, val acc=0.9841, train macro-F1=0.9868, val macro-F1=0.9251
+Epoch 18/20, batch 50/409
+Epoch 18/20, batch 100/409
+Epoch 18/20, batch 150/409
+Epoch 18/20, batch 200/409
+Epoch 18/20, batch 250/409
+Epoch 18/20, batch 300/409
+Epoch 18/20, batch 350/409
+Epoch 18/20, batch 400/409
+Epoch 18: lr=0.001, loss=0.0255, train acc=0.9974, val acc=0.9832, train macro-F1=0.9877, val macro-F1=0.9197
+Epoch 19/20, batch 50/409
+Epoch 19/20, batch 100/409
+Epoch 19/20, batch 150/409
+Epoch 19/20, batch 200/409
+Epoch 19/20, batch 250/409
+Epoch 19/20, batch 300/409
+Epoch 19/20, batch 350/409
+Epoch 19/20, batch 400/409
+Epoch 19: lr=0.001, loss=0.0225, train acc=0.9987, val acc=0.9841, train macro-F1=0.9938, val macro-F1=0.9226
+Epoch 20/20, batch 50/409
+Epoch 20/20, batch 100/409
+Epoch 20/20, batch 150/409
+Epoch 20/20, batch 200/409
+Epoch 20/20, batch 250/409
+Epoch 20/20, batch 300/409
+Epoch 20/20, batch 350/409
+Epoch 20/20, batch 400/409
+Epoch 20: lr=0.001, loss=0.0242, train acc=0.9985, val acc=0.9838, train macro-F1=0.9931, val macro-F1=0.9224
+train: chunk F1=0.9868, recording F1=1.0000, recording accuracy=1.0000
+val: chunk F1=0.9251, recording F1=0.9442, recording accuracy=0.9990
+Saved: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\E26
+E26: 1022.82 s, validation recording macro-F1=0.9442
+Summary: C:\Users\wujci\Desktop\projects\ml\experiments_merged_v2\runs\summary.csv
+[14/12/2026  4:24:57.83] Exit code 0 
