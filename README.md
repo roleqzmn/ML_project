@@ -280,3 +280,23 @@ To run the tests from the repository root:
 cd m1/training
 python -m unittest test_evaluation
 ```
+## Demo
+
+`demo/` is a small web app for trying a trained checkpoint on your own voice. Record in the browser or upload a file (WAV, MP3, M4A, OGG, WEBM or FLAC). The app then:
+
+1. converts the audio to WAV with the same FFmpeg settings as `wav_converter.ps1`,
+2. splits it into 1–3 s speech chunks with `smart_chunk_wav.py` defaults,
+3. normalizes each chunk with `normalize_audio()` and center-crops or pads it to 2 s, as in evaluation,
+4. scores every chunk with the CNN and compares the mean score with the threshold stored in the checkpoint.
+
+The page shows the verdict, the mean score against the threshold, and the recording with its chunks highlighted. A table lists each chunk's score, with a player for the exact audio the model received.
+
+```bash
+python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-demo.txt
+python demo/app.py --model ~/Downloads/model.pt
+```
+
+Open http://127.0.0.1:8000. FFmpeg comes with `imageio-ffmpeg`; no separate install is needed.
+
+Browser recordings are saved as uncompressed 16-bit WAV, with the browser's noise suppression, echo cancellation and automatic gain turned off. The model is very sensitive to compression: the same synthetic voice scored 0.98 as WAV and as 192 kbit/s MP3, but 0.00 as 32 kbit/s MP3.

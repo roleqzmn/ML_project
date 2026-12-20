@@ -1,0 +1,10 @@
+# Demo app (demo/). Install PyTorch first, e.g. the CPU build:
+#   python -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+numpy
+scipy
+soundfile
+webrtcvad-wheels
+fastapi
+uvicorn[standard]
+python-multipart
+imageio-ffmpeg
