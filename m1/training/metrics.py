@@ -51,6 +51,17 @@ def best_f1_threshold(y, scores):
     return float(thresholds[int(np.argmax(values))])
 
 
+def equal_error_rate(y, scores):
+    y, scores = checked(y, scores)
+    thresholds = np.unique(scores)
+    positive = np.sort(scores[y == 1])
+    negative = np.sort(scores[y == 0])
+    frr = np.searchsorted(positive, thresholds, side="left") / len(positive)
+    far = 1 - np.searchsorted(negative, thresholds, side="left") / len(negative)
+    best = int(np.argmin(np.abs(far - frr)))
+    return float((far[best] + frr[best]) / 2), float(thresholds[best])
+
+
 def far_threshold(y, scores, target_far):
     y, scores = checked(y, scores)
     if not 0 <= target_far < 1:

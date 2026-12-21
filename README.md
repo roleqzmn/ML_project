@@ -280,3 +280,52 @@ To run the tests from the repository root:
 cd m1/training
 python -m unittest test_evaluation
 ```
+
+## Demo
+
+`demo/` runs locally on the CPU. The repository includes a trained M1 model at `m1/training/results_m1/model.pt`. You can try it without downloading the dataset or training a model.
+
+### First run on Windows
+
+Open PowerShell in the repository root, the folder containing `requirements-demo.txt`. Use 64-bit Python 3.11. If `python --version` reports that pyenv-win has no active version, replace the first command below with `& "$HOME\.pyenv\pyenv-win\versions\3.11.9\python.exe" -m venv .venv` for an installed Python 3.11.9.
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+.\.venv\Scripts\python.exe -m pip install -r requirements-demo.txt
+```
+
+FFmpeg comes with `imageio-ffmpeg`. No GPU or separate FFmpeg installation is required.
+
+### Start the server
+
+Run this command from the repository root after setup and each time you restart the demo.
+
+```powershell
+.\.venv\Scripts\python.exe demo/app.py --model m1/training/results_m1/model.pt
+```
+
+Keep the terminal open and go to [http://127.0.0.1:8000](http://127.0.0.1:8000). If the port is busy, append `--port 8001` and open [http://127.0.0.1:8001](http://127.0.0.1:8001). Press **Ctrl+C** in the terminal to stop the server.
+
+On Linux or macOS, run the following from the repository root. After setup, repeat only the last command.
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install torch torchaudio -r requirements-demo.txt
+.venv/bin/python demo/app.py --model m1/training/results_m1/model.pt
+```
+
+### Check a voice
+
+1. Choose **Start recording**, allow microphone access, speak for 5–10 seconds and click **Stop**. Alternatively, use **Upload a file** for a WAV, MP3, M4A, OGG, WEBM or FLAC recording up to 50 MB.
+2. Click **Check voice**. Open **Chunk details** to inspect the scores and play the clips the CNN received.
+
+FFmpeg converts the file to WAV. The app uses `smart_chunk_wav.py` to find 1–3 s speech chunks, normalizes each chunk with `normalize_audio()`, then center-crops or pads it to 2 s. One valid chunk is enough. If no speech is detected, the app returns no decision.
+
+### Change the model or threshold
+
+Replace the path after `--model` to load another project checkpoint. By default the demo accepts a recording when the mean score reaches the higher of **0.67** and the threshold stored in the checkpoint. Append `--threshold 0.75` to set an explicit cutoff for one run without modifying the model file. The page shows the active cutoff.
+
+The original M1 cutoff of 0.4233 optimized macro-F1 on individual validation chunks. With the demo preprocessing, 0.67 was the highest cutoff in steps of 0.01 that retained all five authorized validation recordings. Higher cutoffs may reject more authorized speakers. Recheck the cutoff for each new model. The current model does not detect synthetic speech.
+
+Browser recordings are saved as uncompressed 16-bit WAV, with the browser's noise suppression, echo cancellation and automatic gain turned off. The model is very sensitive to compression: the same synthetic voice scored 0.98 as WAV and as 192 kbit/s MP3, but 0.00 as 32 kbit/s MP3.
