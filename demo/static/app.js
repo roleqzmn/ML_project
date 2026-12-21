@@ -6,7 +6,7 @@ const fmt = (value, digits = 3) =>
   value.toLocaleString("en-US", { minimumFractionDigits: digits, maximumFractionDigits: digits });
 const seconds = (value) => fmt(value, 1) + " s";
 
-const state = { blob: null, name: "", url: null };
+const state = { blob: null, name: "", url: null, request: null };
 
 /* ---------- Model line ---------- */
 
@@ -22,6 +22,7 @@ fetch("/api/model")
 
 const tabs = [$("tab-record"), $("tab-upload")];
 function selectTab(tab) {
+  if (tab === $("tab-upload") && recorder) stopRecording();
   tabs.forEach((t) => {
     const on = t === tab;
     t.setAttribute("aria-selected", on);
@@ -42,14 +43,27 @@ tabs.forEach((tab, i) => {
 /* ---------- Current take ---------- */
 
 function setTake(blob, name) {
+  state.request?.abort();
+  state.request = null;
+  player.pause();
+  setPlaying(null);
+  player.removeAttribute("src");
+  player.load();
+  result.hidden = true;
+  result.replaceChildren();
+  window.onresize = drawLive;
   if (state.url) URL.revokeObjectURL(state.url);
   state.blob = blob;
   state.name = name;
   state.url = blob ? URL.createObjectURL(blob) : null;
   $("take").hidden = !blob;
-  $("take-audio").src = state.url || "";
+  if (state.url) $("take-audio").src = state.url;
+  else {
+    $("take-audio").removeAttribute("src");
+    $("take-audio").load();
+  }
   $("take-name").textContent = name;
-  $("check").disabled = !blob;
+  setBusy(false);
   showError("");
 }
 
@@ -155,8 +169,14 @@ async function startRecording() {
   };
   source.connect(tap);
   const started = performance.now();
+  if ($("panel-record").hidden) {
+    stream.getTracks().forEach((t) => t.stop());
+    context.close();
+    return;
+  }
   recorder = { stream, context, parts, started };
   setTake(null, "");
+  $("file").value = "";
   $("record").classList.add("is-recording");
   $("record-label").textContent = "Stop";
   $("timer").classList.add("is-live");
@@ -205,14 +225,24 @@ function encodeWav(parts, samples, rate) {
   return new Blob([view], { type: "audio/wav" });
 }
 
-$("record").addEventListener("click", () => (recorder ? stopRecording() : startRecording()));
+$("record").addEventListener("click", async () => {
+  if (recorder) return stopRecording();
+  $("record").disabled = true;
+  try {
+    await startRecording();
+  } finally {
+    $("record").disabled = false;
+  }
+});
 
 /* ---------- Upload ---------- */
 
 function useFile(file) {
   if (!file) return;
+  $("file").value = "";
   const mb = file.size / 1024 / 1024;
   if (mb > 50) {
+    setTake(null, "");
     showError("The file is larger than 50 MB. Choose a shorter recording.");
     return;
   }
@@ -243,30 +273,39 @@ function showLoading() {
     <div class="skeleton bar"></div><p class="loading-note">Splitting the recording into chunks and asking the model…</p>`;
 }
 
-$("check").addEventListener("click", async () => {
-  if (!state.blob) return;
+function setBusy(busy) {
   const button = $("check");
-  button.disabled = true;
-  button.classList.add("is-busy");
-  button.textContent = "Checking…";
+  button.disabled = busy || !state.blob;
+  button.classList.toggle("is-busy", busy);
+  button.textContent = busy ? "Checking…" : "Check voice";
+}
+
+$("check").addEventListener("click", async () => {
+  if (!state.blob || state.request) return;
+  const request = new AbortController();
+  state.request = request;
+  setBusy(true);
   showError("");
   showLoading();
   const body = new FormData();
   body.append("file", state.blob, state.blob.name || "recording.wav");
   try {
-    const response = await fetch("/api/analyze", { method: "POST", body });
+    const response = await fetch("/api/analyze", { method: "POST", body, signal: request.signal });
     const data = await response.json();
+    if (request !== state.request) return;
     if (!response.ok) throw new Error(data.detail || "The server could not process the recording.");
     render(data);
   } catch (error) {
+    if (request !== state.request) return;
     result.hidden = true;
     showError(error.message === "Failed to fetch"
       ? "The server is not responding. Check that the app is still running in the terminal."
       : error.message);
   } finally {
-    button.disabled = false;
-    button.classList.remove("is-busy");
-    button.textContent = "Check voice";
+    if (request === state.request) {
+      state.request = null;
+      setBusy(false);
+    }
   }
 });
 
@@ -288,9 +327,9 @@ function render(data) {
   } else {
     result.classList.add(data.allowed ? "is-allowed" : "is-denied");
     q(".verdict-word").textContent = data.allowed ? "Access granted" : "Access denied";
-    const relation = data.allowed ? "above the threshold" : "below the threshold";
-    q(".verdict-why").innerHTML =
-      `The mean score <strong>${fmt(data.mean_score)}</strong> is ${relation} of ${fmt(data.threshold)}. ` +
+    const relation = data.allowed ? "meets" : "is below";
+    q(".verdict-why").textContent =
+      `The mean score ${fmt(data.mean_score, 5)} ${relation} the threshold of ${fmt(data.threshold)}. ` +
       `The model scored ${n} speech ${plural(n, "chunk", "chunks")}.`;
     const scale = q(".scale");
     scale.style.setProperty("--t", `${data.threshold * 100}%`);
@@ -368,7 +407,7 @@ function fillTable(body, chunks) {
       <td>${fmt(c.start, 1)}–${seconds(c.end)}</td>
       <td class="num">${Math.round(c.speech_ratio * 100)}%</td>
       <td class="num">${fmt(c.score)}</td>
-      <td><span class="pill ${c.allowed ? "ok" : "no"}">${c.allowed ? "allowed" : "denied"}</span></td>
+      <td><span class="pill ${c.allowed ? "ok" : "no"}">${c.allowed ? "met" : "below"}</span></td>
       <td class="num"><button class="play" type="button">${PLAY}</button></td>`;
     const button = row.querySelector(".play");
     button.dataset.label = `Listen to chunk ${i + 1}`;

@@ -34,6 +34,7 @@ from normalize_audio import SR, normalize_audio  # noqa: E402
 SECONDS = 2  # train.SECONDS; importing train.py would pull in the training stack.
 CHUNK_OPTIONS = chunker.parse_args(["input", "output"])  # the script's defaults
 WAVEFORM_POINTS = 480
+RECORDING_THRESHOLD = 0.67
 
 
 class AudioError(ValueError):
@@ -50,7 +51,7 @@ class Model:
     path: Path
 
     @classmethod
-    def load(cls, path: Path) -> "Model":
+    def load(cls, path: Path, threshold: float | None = None) -> "Model":
         checkpoint = torch.load(path, map_location="cpu", weights_only=True)
         if checkpoint.get("sample_rate") != SR or checkpoint.get("seconds") != SECONDS:
             raise ValueError("Checkpoint audio settings do not match the demo (16 kHz, 2 s)")
@@ -59,8 +60,12 @@ class Model:
         network = create_model(name, **options)
         network.load_state_dict(checkpoint["model"])
         network.eval()
-        return cls(network, float(checkpoint["threshold"]), name, options,
-                   int(checkpoint.get("epoch", 0)), path)
+        # Training optimized the checkpoint threshold for individual chunks.
+        if threshold is None:
+            threshold = max(float(checkpoint["threshold"]), RECORDING_THRESHOLD)
+        if not 0 < threshold <= 1:
+            raise ValueError("Recording threshold must be in (0, 1].")
+        return cls(network, threshold, name, options, int(checkpoint.get("epoch", 0)), path)
 
     @torch.inference_mode()
     def scores(self, clips: np.ndarray) -> list[float]:

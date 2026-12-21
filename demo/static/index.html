@@ -77,12 +77,12 @@
       <summary></summary>
       <table class="chunks">
         <thead>
-          <tr><th scope="col">#</th><th scope="col">Chunk</th><th scope="col" class="num">Speech</th><th scope="col" class="num">Score</th><th scope="col">Decision</th><th scope="col"><span class="sr">Listen</span></th></tr>
+          <tr><th scope="col">#</th><th scope="col">Chunk</th><th scope="col" class="num">Speech</th><th scope="col" class="num">Score</th><th scope="col">Cutoff</th><th scope="col"><span class="sr">Listen</span></th></tr>
         </thead>
         <tbody></tbody>
       </table>
       <p class="skipped"></p>
-      <p class="how">The file is converted to WAV and split into 1–3&nbsp;s speech chunks (WebRTC voice activity detection). Each chunk is loudness-normalized and trimmed to 2&nbsp;s, the length the model saw in training. The players play exactly what the model heard. The decision is the mean score compared with the threshold.</p>
+      <p class="how">Each player plays the normalized 2&nbsp;s input to the model. Colors show whether individual scores meet the cutoff. Access is granted when the mean score meets the threshold. A single speech chunk is enough for a decision. This model cannot verify whether a voice is synthetic.</p>
     </details>
   </template>
 

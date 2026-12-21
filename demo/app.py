@@ -10,7 +10,7 @@ from fastapi import FastAPI, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from pipeline import AudioError, Model, analyze
+from pipeline import AudioError, Model, RECORDING_THRESHOLD, analyze
 
 STATIC = Path(__file__).resolve().parent / "static"
 MAX_BYTES = 50 * 1024 * 1024
@@ -52,8 +52,10 @@ def main():
                         help="Checkpoint saved by m1/training/train.py")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8000)
+    parser.add_argument("--threshold", type=float,
+                        help=f"Recording score cutoff (default: at least {RECORDING_THRESHOLD})")
     args = parser.parse_args()
-    model = Model.load(args.model.expanduser())
+    model = Model.load(args.model.expanduser(), args.threshold)
     print(f"Model: {model.name} {model.options}, threshold {model.threshold:.4f}")
     print(f"Open http://{args.host}:{args.port}")
     uvicorn.run(app, host=args.host, port=args.port, log_level="warning")
